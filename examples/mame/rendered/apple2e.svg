@@ -1,0 +1,711 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1541" height="3070" viewBox="0 -67.6 1540.8 3069.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Apple //e: maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="1540.8" height="3069.6" fill="#fff"/>
+<path d="M65.9 0.0L65.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 0.0L301.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 0.0L301.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 46.0L301.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M183.9 0.0L183.9 46.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="242.9" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">LC</text>
+<text x="43.4" y="42.9" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="124.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="242.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="183.9" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 0</text>
+<path d="M65.9 170.8L65.9 216.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 170.8L301.9 216.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 170.8L301.9 170.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 216.8L301.9 216.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="183.9" y="198.2" font-size="12.5" text-anchor="middle" font-weight="bold">LC</text>
+<text x="43.4" y="213.7" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="181.7" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="183.9" y="157.4" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 1</text>
+<path d="M65.9 341.6L65.9 387.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 341.6L301.9 387.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 341.6L301.9 341.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 387.6L301.9 387.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="183.9" y="369.0" font-size="12.5" text-anchor="middle" font-weight="bold">LC ROMSWITCH</text>
+<text x="43.4" y="384.5" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="352.5" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="183.9" y="328.2" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 2</text>
+<path d="M65.9 512.4L65.9 558.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 512.4L301.9 558.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 512.4L301.9 512.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 558.4L301.9 558.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="539.8" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M183.9 512.4L183.9 558.4" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="242.9" y="539.8" font-size="12.5" text-anchor="middle" font-weight="bold">LC</text>
+<text x="43.4" y="555.3" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="523.3" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="124.9" y="507.1" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="242.9" y="507.1" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="183.9" y="479.0" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 3</text>
+<path d="M65.9 683.2L65.9 729.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 683.2L301.9 729.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 683.2L301.9 683.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 729.2L301.9 729.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="183.9" y="710.6" font-size="12.5" text-anchor="middle" font-weight="bold">LC</text>
+<text x="43.4" y="726.1" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="694.1" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="183.9" y="669.8" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 4</text>
+<path d="M65.9 854.0L65.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M301.9 854.0L301.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 854.0L301.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 900.0L301.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M183.9 854.0L183.9 900.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="242.9" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">LC</text>
+<text x="43.4" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="43.4" y="864.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="124.9" y="848.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="242.9" y="848.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="183.9" y="820.6" font-size="13" text-anchor="middle" font-weight="bold">LCBANK = 5</text>
+<path d="M425.0 0.0L425.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 0.0L661.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 0.0L661.0 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 46.0L661.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY LCBANK</text>
+<text x="402.5" y="42.9" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="402.5" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="543.0" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">UPPERBANK = 0</text>
+<path d="M425.0 120.0L425.0 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 120.0L661.0 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 120.0L661.0 120.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 166.0L661.0 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="147.4" font-size="12.5" text-anchor="middle" font-weight="bold">INH</text>
+<text x="402.5" y="162.9" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="402.5" y="130.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="543.0" y="106.6" font-size="13" text-anchor="middle" font-weight="bold">UPPERBANK = 1</text>
+<path d="M425.0 240.0L425.0 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 240.0L661.0 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 240.0L661.0 240.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 286.0L661.0 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="267.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="282.9" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="250.9" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<text x="543.0" y="226.6" font-size="13" text-anchor="middle" font-weight="bold">C800BANK = 0</text>
+<path d="M425.0 360.0L425.0 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 360.0L661.0 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 360.0L661.0 360.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 406.0L661.0 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="387.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800 INT</text>
+<path d="M543.0 360.0L543.0 406.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="387.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="402.9" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="370.9" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<text x="484.0" y="354.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="354.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="326.6" font-size="13" text-anchor="middle" font-weight="bold">C800BANK = 1</text>
+<path d="M425.0 480.0L425.0 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 480.0L661.0 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 480.0L661.0 480.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 526.0L661.0 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="507.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800 B2 INT</text>
+<path d="M543.0 480.0L543.0 526.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="507.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="522.9" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="490.9" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<text x="484.0" y="474.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="474.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="446.6" font-size="13" text-anchor="middle" font-weight="bold">C800BANK = 2</text>
+<path d="M425.0 600.0L425.0 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 600.0L661.0 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 600.0L661.0 600.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 646.0L661.0 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="627.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800 CEC</text>
+<path d="M543.0 600.0L543.0 646.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="627.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="401.9" y="642.9" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="610.9" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<text x="484.0" y="594.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="594.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="566.6" font-size="13" text-anchor="middle" font-weight="bold">C800BANK = 3</text>
+<path d="M425.0 720.0L425.0 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 720.0L661.0 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 720.0L661.0 720.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 766.0L661.0 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="747.4" font-size="12.5" text-anchor="middle" font-weight="bold">C800 CEC BANK</text>
+<path d="M543.0 720.0L543.0 766.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="747.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="401.9" y="762.9" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="401.9" y="730.9" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<text x="484.0" y="714.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="714.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="686.6" font-size="13" text-anchor="middle" font-weight="bold">C800BANK = 4</text>
+<path d="M425.0 840.0L425.0 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 840.0L661.0 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 840.0L661.0 840.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 886.0L661.0 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="867.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM4000</text>
+<text x="401.9" y="882.9" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="401.9" y="850.9" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<text x="543.0" y="826.6" font-size="13" text-anchor="middle" font-weight="bold">4000BANK = 0</text>
+<path d="M425.0 960.0L425.0 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 960.0L661.0 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 960.0L661.0 960.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1006.0L661.0 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="987.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM4000</text>
+<path d="M543.0 960.0L543.0 1006.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="987.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM4000</text>
+<text x="401.9" y="1002.9" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="401.9" y="970.9" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<text x="484.0" y="954.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="954.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="926.6" font-size="13" text-anchor="middle" font-weight="bold">4000BANK = 1</text>
+<path d="M425.0 1080.0L425.0 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1080.0L661.0 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1080.0L661.0 1080.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1126.0L661.0 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="1107.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM4000</text>
+<path d="M543.0 1080.0L543.0 1126.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="1107.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM4000</text>
+<text x="401.9" y="1122.9" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="401.9" y="1090.9" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<text x="484.0" y="1074.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="1074.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="1046.6" font-size="13" text-anchor="middle" font-weight="bold">4000BANK = 2</text>
+<path d="M425.0 1200.0L425.0 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1200.0L661.0 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1200.0L661.0 1200.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1246.0L661.0 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="1227.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM4000</text>
+<text x="401.9" y="1242.9" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="401.9" y="1210.9" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<text x="543.0" y="1186.6" font-size="13" text-anchor="middle" font-weight="bold">4000BANK = 3</text>
+<path d="M425.0 1320.0L425.0 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1320.0L661.0 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1320.0L661.0 1320.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1366.0L661.0 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="1347.4" font-size="12.5" text-anchor="middle" font-weight="bold">CEC8000</text>
+<path d="M543.0 1320.0L543.0 1366.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="1347.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM8000</text>
+<path d="M425.0 1366.0L425.0 1412.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1366.0L661.0 1412.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1366.0L661.0 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1412.0L661.0 1412.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="1393.4" font-size="12.5" text-anchor="middle" font-weight="bold">CEC4000</text>
+<path d="M543.0 1366.0L543.0 1412.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="1393.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM4000</text>
+<text x="401.9" y="1363.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="401.9" y="1376.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M385.9 1366.0L418.0 1366.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="401.9" y="1330.9" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<text x="401.9" y="1408.9" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="484.0" y="1314.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="1314.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="1286.6" font-size="13" text-anchor="middle" font-weight="bold">4000BANK = 4</text>
+<path d="M425.0 1486.0L425.0 1532.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1486.0L661.0 1532.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1486.0L661.0 1486.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1532.0L661.0 1532.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="1513.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM2000</text>
+<text x="402.8" y="1528.9" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="402.8" y="1496.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="543.0" y="1472.6" font-size="13" text-anchor="middle" font-weight="bold">2000BANK = 0</text>
+<path d="M425.0 1606.0L425.0 1652.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1606.0L661.0 1652.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1606.0L661.0 1606.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1652.0L661.0 1652.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="1633.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM2000</text>
+<path d="M543.0 1606.0L543.0 1652.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="1633.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM2000</text>
+<text x="402.8" y="1648.9" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="402.8" y="1616.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="484.0" y="1600.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="1600.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="1572.6" font-size="13" text-anchor="middle" font-weight="bold">2000BANK = 1</text>
+<path d="M425.0 1726.0L425.0 1772.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1726.0L661.0 1772.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1726.0L661.0 1726.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1772.0L661.0 1772.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="1753.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM2000</text>
+<path d="M543.0 1726.0L543.0 1772.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="1753.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM2000</text>
+<text x="402.8" y="1768.9" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="402.8" y="1736.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="484.0" y="1720.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="1720.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="1692.6" font-size="13" text-anchor="middle" font-weight="bold">2000BANK = 2</text>
+<path d="M425.0 1846.0L425.0 1892.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1846.0L661.0 1892.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1846.0L661.0 1846.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1892.0L661.0 1892.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="1873.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM2000</text>
+<text x="402.8" y="1888.9" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="402.8" y="1856.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="543.0" y="1832.6" font-size="13" text-anchor="middle" font-weight="bold">2000BANK = 3</text>
+<path d="M425.0 1966.0L425.0 2012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 1966.0L661.0 2012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 1966.0L661.0 1966.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2012.0L661.0 2012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="1993.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0800</text>
+<text x="402.8" y="2008.9" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="402.8" y="1976.9" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<text x="543.0" y="1952.6" font-size="13" text-anchor="middle" font-weight="bold">0800BANK = 0</text>
+<path d="M425.0 2086.0L425.0 2132.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 2086.0L661.0 2132.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2086.0L661.0 2086.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2132.0L661.0 2132.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="2113.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0800</text>
+<path d="M543.0 2086.0L543.0 2132.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="2113.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0800</text>
+<text x="402.8" y="2128.9" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="402.8" y="2096.9" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<text x="484.0" y="2080.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="2080.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="2052.6" font-size="13" text-anchor="middle" font-weight="bold">0800BANK = 1</text>
+<path d="M425.0 2206.0L425.0 2252.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 2206.0L661.0 2252.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2206.0L661.0 2206.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2252.0L661.0 2252.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="484.0" y="2233.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0800</text>
+<path d="M543.0 2206.0L543.0 2252.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="602.0" y="2233.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0800</text>
+<text x="402.8" y="2248.9" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="402.8" y="2216.9" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<text x="484.0" y="2200.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="602.0" y="2200.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="543.0" y="2172.6" font-size="13" text-anchor="middle" font-weight="bold">0800BANK = 2</text>
+<path d="M425.0 2326.0L425.0 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M661.0 2326.0L661.0 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2326.0L661.0 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M425.0 2372.0L661.0 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="543.0" y="2353.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0800</text>
+<text x="402.8" y="2368.9" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="402.8" y="2336.9" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<text x="543.0" y="2312.6" font-size="13" text-anchor="middle" font-weight="bold">0800BANK = 3</text>
+<path d="M784.1 0.0L784.1 548.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 0.0L902.1 548.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 0.0L902.1 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 548.6L902.1 548.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="271.5" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="843.1" y="286.0" font-size="12.5" text-anchor="middle" font-weight="bold">UPPERBANK</text>
+<path d="M784.1 548.6L784.1 640.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 548.6L902.1 640.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 548.6L902.1 548.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 640.1L902.1 640.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="591.5" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="843.1" y="606.0" font-size="12.5" text-anchor="middle" font-weight="bold">C800BANK</text>
+<path d="M784.1 640.1L784.1 731.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 640.1L902.1 731.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 640.1L902.1 640.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 731.5L902.1 731.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="690.2" font-size="12.5" text-anchor="middle" font-weight="bold">BANKS AND I/O</text>
+<path d="M784.1 731.5L784.1 2194.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 731.5L902.1 2194.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 731.5L902.1 731.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2194.5L902.1 2194.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="1460.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="843.1" y="1474.7" font-size="12.5" text-anchor="middle" font-weight="bold">4000BANK</text>
+<path d="M784.1 2194.5L784.1 2560.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 2194.5L902.1 2560.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2194.5L902.1 2194.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2560.2L902.1 2560.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="2374.6" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="843.1" y="2389.1" font-size="12.5" text-anchor="middle" font-weight="bold">2000BANK</text>
+<path d="M784.1 2560.2L784.1 2834.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 2560.2L902.1 2834.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2560.2L902.1 2560.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2834.6L902.1 2834.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="2694.6" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="843.1" y="2709.1" font-size="12.5" text-anchor="middle" font-weight="bold">0800BANK</text>
+<path d="M784.1 2834.6L784.1 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M902.1 2834.6L902.1 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2834.6L902.1 2834.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M784.1 2926.0L902.1 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="843.1" y="2884.7" font-size="12.5" text-anchor="middle" font-weight="bold">BANKS</text>
+<text x="761.0" y="545.7" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="761.0" y="559.4" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<path d="M745.0 548.6L777.1 548.6" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="761.0" y="637.1" font-size="11" text-anchor="middle" font-weight="bold">C800</text>
+<text x="761.0" y="650.8" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<path d="M745.0 640.1L777.1 640.1" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="728.6" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="761.0" y="742.2" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M745.0 731.5L777.1 731.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="2191.6" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="761.0" y="2205.2" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M745.0 2194.5L777.1 2194.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="2557.3" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="761.0" y="2571.0" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<path d="M745.0 2560.2L777.1 2560.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="2831.6" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="761.0" y="2845.3" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<path d="M745.0 2834.6L777.1 2834.6" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="761.0" y="2922.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="843.1" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">W65C02 MEMORY</text>
+<path d="M1024.6 0.0L1024.6 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 0.0L1142.6 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 0.0L1142.6 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 46.0L1142.6 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="20.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="34.7" font-size="12.5" text-anchor="middle" font-weight="bold">C400BANK</text>
+<path d="M1024.6 46.0L1024.6 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 46.0L1142.6 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 46.0L1142.6 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 92.0L1142.6 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="66.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="80.7" font-size="12.5" text-anchor="middle" font-weight="bold">C300BANK</text>
+<path d="M1024.6 92.0L1024.6 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 92.0L1142.6 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 92.0L1142.6 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 138.0L1142.6 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="112.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="126.7" font-size="12.5" text-anchor="middle" font-weight="bold">C100BANK</text>
+<path d="M1024.6 138.0L1024.6 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 138.0L1142.6 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 138.0L1142.6 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 184.0L1142.6 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="165.4" font-size="12.5" text-anchor="middle" font-weight="bold">C080</text>
+<path d="M1024.6 184.0L1024.6 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 184.0L1142.6 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 184.0L1142.6 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 230.0L1142.6 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="211.4" font-size="12.5" text-anchor="middle" font-weight="bold">C000</text>
+<text x="1001.8" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1001.8" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<path d="M986.1 46.0L1017.6 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1001.8" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1001.8" y="181.1" font-size="11" text-anchor="middle" font-weight="bold">C080</text>
+<text x="1001.8" y="194.7" font-size="11" text-anchor="middle" font-weight="bold">C07F</text>
+<path d="M986.1 184.0L1017.6 184.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1001.8" y="89.1" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1001.8" y="102.7" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<path d="M986.1 92.0L1017.6 92.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1001.8" y="135.1" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1001.8" y="148.7" font-size="11" text-anchor="middle" font-weight="bold">C0FF</text>
+<path d="M986.1 138.0L1017.6 138.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1001.8" y="226.9" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="1083.6" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">BANKS AND I/O DETAIL</text>
+<path d="M1024.6 2234.0L1024.6 2280.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 2234.0L1142.6 2280.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2234.0L1142.6 2234.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2280.0L1142.6 2280.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="2254.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="2268.7" font-size="12.5" text-anchor="middle" font-weight="bold">0400BANK</text>
+<path d="M1024.6 2280.0L1024.6 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 2280.0L1142.6 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2280.0L1142.6 2280.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2326.0L1142.6 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="2300.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="2314.7" font-size="12.5" text-anchor="middle" font-weight="bold">0200BANK</text>
+<path d="M1024.6 2326.0L1024.6 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1142.6 2326.0L1142.6 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2326.0L1142.6 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1024.6 2372.0L1142.6 2372.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1083.6" y="2346.2" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED BY</text>
+<text x="1083.6" y="2360.7" font-size="12.5" text-anchor="middle" font-weight="bold">0000BANK</text>
+<text x="1002.8" y="2277.1" font-size="11" text-anchor="middle" font-weight="bold">0400</text>
+<text x="1002.8" y="2290.7" font-size="11" text-anchor="middle" font-weight="bold">03FF</text>
+<path d="M987.9 2280.0L1017.6 2280.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1002.8" y="2244.9" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<text x="1002.8" y="2323.1" font-size="11" text-anchor="middle" font-weight="bold">0200</text>
+<text x="1002.8" y="2336.7" font-size="11" text-anchor="middle" font-weight="bold">01FF</text>
+<path d="M987.9 2326.0L1017.6 2326.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1002.8" y="2368.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="1083.6" y="2220.6" font-size="13" text-anchor="middle" font-weight="bold">BANKS DETAIL</text>
+<path d="M1238.3 0.0L1238.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 0.0L1474.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 0.0L1474.3 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 46.0L1474.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="42.9" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1356.3" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">C400BANK = 0</text>
+<path d="M1238.3 120.0L1238.3 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 120.0L1474.3 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 120.0L1474.3 120.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 166.0L1474.3 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="147.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400 INT</text>
+<path d="M1356.3 120.0L1356.3 166.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="147.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="162.9" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="130.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1297.3" y="114.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="114.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="86.6" font-size="13" text-anchor="middle" font-weight="bold">C400BANK = 1</text>
+<path d="M1238.3 240.0L1238.3 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 240.0L1474.3 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 240.0L1474.3 240.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 286.0L1474.3 286.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="267.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400 INT BANK</text>
+<path d="M1356.3 240.0L1356.3 286.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="267.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="282.9" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="250.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1297.3" y="234.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="234.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="206.6" font-size="13" text-anchor="middle" font-weight="bold">C400BANK = 2</text>
+<path d="M1238.3 360.0L1238.3 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 360.0L1474.3 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 360.0L1474.3 360.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 406.0L1474.3 406.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="387.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400 CEC</text>
+<text x="1497.1" y="402.9" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="370.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1356.3" y="346.6" font-size="13" text-anchor="middle" font-weight="bold">C400BANK = 3</text>
+<path d="M1238.3 480.0L1238.3 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 480.0L1474.3 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 480.0L1474.3 480.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 526.0L1474.3 526.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="507.4" font-size="12.5" text-anchor="middle" font-weight="bold">C400 CEC BANK</text>
+<path d="M1356.3 480.0L1356.3 526.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="507.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="522.9" font-size="11" text-anchor="middle" font-weight="bold">C400</text>
+<text x="1497.1" y="490.9" font-size="11" text-anchor="middle" font-weight="bold">C7FF</text>
+<text x="1297.3" y="474.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="474.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="446.6" font-size="13" text-anchor="middle" font-weight="bold">C400BANK = 4</text>
+<path d="M1238.3 600.0L1238.3 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 600.0L1474.3 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 600.0L1474.3 600.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 646.0L1474.3 646.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="627.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="642.9" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="610.9" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<text x="1356.3" y="586.6" font-size="13" text-anchor="middle" font-weight="bold">C300BANK = 0</text>
+<path d="M1238.3 720.0L1238.3 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 720.0L1474.3 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 720.0L1474.3 720.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 766.0L1474.3 766.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="747.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300 INT</text>
+<text x="1497.1" y="762.9" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="730.9" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<text x="1356.3" y="706.6" font-size="13" text-anchor="middle" font-weight="bold">C300BANK = 1</text>
+<path d="M1238.3 840.0L1238.3 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 840.0L1474.3 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 840.0L1474.3 840.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 886.0L1474.3 886.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="867.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300 INT BANK</text>
+<path d="M1356.3 840.0L1356.3 886.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="867.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300 INT</text>
+<text x="1497.1" y="882.9" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="850.9" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<text x="1297.3" y="834.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="834.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="806.6" font-size="13" text-anchor="middle" font-weight="bold">C300BANK = 2</text>
+<path d="M1238.3 960.0L1238.3 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 960.0L1474.3 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 960.0L1474.3 960.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1006.0L1474.3 1006.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="987.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300 CEC</text>
+<path d="M1356.3 960.0L1356.3 1006.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="987.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1002.9" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="970.9" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<text x="1297.3" y="954.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="954.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="926.6" font-size="13" text-anchor="middle" font-weight="bold">C300BANK = 3</text>
+<path d="M1238.3 1080.0L1238.3 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1080.0L1474.3 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1080.0L1474.3 1080.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1126.0L1474.3 1126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1107.4" font-size="12.5" text-anchor="middle" font-weight="bold">C300 CEC BANK</text>
+<path d="M1356.3 1080.0L1356.3 1126.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1107.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1122.9" font-size="11" text-anchor="middle" font-weight="bold">C300</text>
+<text x="1497.1" y="1090.9" font-size="11" text-anchor="middle" font-weight="bold">C3FF</text>
+<text x="1297.3" y="1074.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1074.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1046.6" font-size="13" text-anchor="middle" font-weight="bold">C300BANK = 4</text>
+<path d="M1238.3 1200.0L1238.3 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1200.0L1474.3 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1200.0L1474.3 1200.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1246.0L1474.3 1246.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="1227.4" font-size="12.5" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1242.9" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1210.9" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<text x="1356.3" y="1186.6" font-size="13" text-anchor="middle" font-weight="bold">C100BANK = 0</text>
+<path d="M1238.3 1320.0L1238.3 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1320.0L1474.3 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1320.0L1474.3 1320.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1366.0L1474.3 1366.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1347.4" font-size="12.5" text-anchor="middle" font-weight="bold">C100 INT</text>
+<path d="M1356.3 1320.0L1356.3 1366.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1347.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1362.9" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1330.9" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<text x="1297.3" y="1314.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1314.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1286.6" font-size="13" text-anchor="middle" font-weight="bold">C100BANK = 1</text>
+<path d="M1238.3 1440.0L1238.3 1486.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1440.0L1474.3 1486.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1440.0L1474.3 1440.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1486.0L1474.3 1486.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1467.4" font-size="12.5" text-anchor="middle" font-weight="bold">C100 INT BANK</text>
+<path d="M1356.3 1440.0L1356.3 1486.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1467.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1482.9" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1450.9" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<text x="1297.3" y="1434.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1434.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1406.6" font-size="13" text-anchor="middle" font-weight="bold">C100BANK = 2</text>
+<path d="M1238.3 1560.0L1238.3 1606.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1560.0L1474.3 1606.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1560.0L1474.3 1560.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1606.0L1474.3 1606.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1587.4" font-size="12.5" text-anchor="middle" font-weight="bold">C100 CEC</text>
+<path d="M1356.3 1560.0L1356.3 1606.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1587.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1602.9" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1570.9" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<text x="1297.3" y="1554.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1554.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1526.6" font-size="13" text-anchor="middle" font-weight="bold">C100BANK = 3</text>
+<path d="M1238.3 1680.0L1238.3 1726.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1680.0L1474.3 1726.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1680.0L1474.3 1680.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1726.0L1474.3 1726.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1707.4" font-size="12.5" text-anchor="middle" font-weight="bold">C100 CEC BANK</text>
+<path d="M1356.3 1680.0L1356.3 1726.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1707.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="1497.1" y="1722.9" font-size="11" text-anchor="middle" font-weight="bold">C100</text>
+<text x="1497.1" y="1690.9" font-size="11" text-anchor="middle" font-weight="bold">C2FF</text>
+<text x="1297.3" y="1674.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1674.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1646.6" font-size="13" text-anchor="middle" font-weight="bold">C100BANK = 4</text>
+<path d="M1238.3 1800.0L1238.3 1846.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1800.0L1474.3 1846.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1800.0L1474.3 1800.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1846.0L1474.3 1846.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="1827.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0400</text>
+<text x="1496.2" y="1842.9" font-size="11" text-anchor="middle" font-weight="bold">0400</text>
+<text x="1496.2" y="1810.9" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<text x="1356.3" y="1786.6" font-size="13" text-anchor="middle" font-weight="bold">0400BANK = 0</text>
+<path d="M1238.3 1920.0L1238.3 1966.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 1920.0L1474.3 1966.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1920.0L1474.3 1920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 1966.0L1474.3 1966.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="1947.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0400</text>
+<path d="M1356.3 1920.0L1356.3 1966.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="1947.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0400</text>
+<text x="1496.2" y="1962.9" font-size="11" text-anchor="middle" font-weight="bold">0400</text>
+<text x="1496.2" y="1930.9" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<text x="1297.3" y="1914.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="1914.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="1886.6" font-size="13" text-anchor="middle" font-weight="bold">0400BANK = 1</text>
+<path d="M1238.3 2040.0L1238.3 2086.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2040.0L1474.3 2086.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2040.0L1474.3 2040.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2086.0L1474.3 2086.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="2067.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0400</text>
+<path d="M1356.3 2040.0L1356.3 2086.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="2067.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0400</text>
+<text x="1496.2" y="2082.9" font-size="11" text-anchor="middle" font-weight="bold">0400</text>
+<text x="1496.2" y="2050.9" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<text x="1297.3" y="2034.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="2034.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="2006.6" font-size="13" text-anchor="middle" font-weight="bold">0400BANK = 2</text>
+<path d="M1238.3 2160.0L1238.3 2206.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2160.0L1474.3 2206.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2160.0L1474.3 2160.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2206.0L1474.3 2206.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="2187.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0400</text>
+<text x="1496.2" y="2202.9" font-size="11" text-anchor="middle" font-weight="bold">0400</text>
+<text x="1496.2" y="2170.9" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<text x="1356.3" y="2146.6" font-size="13" text-anchor="middle" font-weight="bold">0400BANK = 3</text>
+<path d="M1238.3 2280.0L1238.3 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2280.0L1474.3 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2280.0L1474.3 2280.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2326.0L1474.3 2326.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="2307.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0200</text>
+<text x="1496.2" y="2322.9" font-size="11" text-anchor="middle" font-weight="bold">0200</text>
+<text x="1496.2" y="2290.9" font-size="11" text-anchor="middle" font-weight="bold">03FF</text>
+<text x="1356.3" y="2266.6" font-size="13" text-anchor="middle" font-weight="bold">0200BANK = 0</text>
+<path d="M1238.3 2400.0L1238.3 2446.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2400.0L1474.3 2446.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2400.0L1474.3 2400.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2446.0L1474.3 2446.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="2427.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0200</text>
+<path d="M1356.3 2400.0L1356.3 2446.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="2427.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0200</text>
+<text x="1496.2" y="2442.9" font-size="11" text-anchor="middle" font-weight="bold">0200</text>
+<text x="1496.2" y="2410.9" font-size="11" text-anchor="middle" font-weight="bold">03FF</text>
+<text x="1297.3" y="2394.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="2394.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="2366.6" font-size="13" text-anchor="middle" font-weight="bold">0200BANK = 1</text>
+<path d="M1238.3 2520.0L1238.3 2566.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2520.0L1474.3 2566.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2520.0L1474.3 2520.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2566.0L1474.3 2566.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1297.3" y="2547.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0200</text>
+<path d="M1356.3 2520.0L1356.3 2566.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="1415.3" y="2547.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0200</text>
+<text x="1496.2" y="2562.9" font-size="11" text-anchor="middle" font-weight="bold">0200</text>
+<text x="1496.2" y="2530.9" font-size="11" text-anchor="middle" font-weight="bold">03FF</text>
+<text x="1297.3" y="2514.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="1415.3" y="2514.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="1356.3" y="2486.6" font-size="13" text-anchor="middle" font-weight="bold">0200BANK = 2</text>
+<path d="M1238.3 2640.0L1238.3 2686.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2640.0L1474.3 2686.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2640.0L1474.3 2640.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2686.0L1474.3 2686.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="2667.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0200</text>
+<text x="1496.2" y="2682.9" font-size="11" text-anchor="middle" font-weight="bold">0200</text>
+<text x="1496.2" y="2650.9" font-size="11" text-anchor="middle" font-weight="bold">03FF</text>
+<text x="1356.3" y="2626.6" font-size="13" text-anchor="middle" font-weight="bold">0200BANK = 3</text>
+<path d="M1238.3 2760.0L1238.3 2806.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2760.0L1474.3 2806.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2760.0L1474.3 2760.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2806.0L1474.3 2806.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="2787.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM0000</text>
+<text x="1496.2" y="2802.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="1496.2" y="2770.9" font-size="11" text-anchor="middle" font-weight="bold">01FF</text>
+<text x="1356.3" y="2746.6" font-size="13" text-anchor="middle" font-weight="bold">0000BANK = 0</text>
+<path d="M1238.3 2880.0L1238.3 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1474.3 2880.0L1474.3 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2880.0L1474.3 2880.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1238.3 2926.0L1474.3 2926.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1356.3" y="2907.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUXRAM0000</text>
+<text x="1496.2" y="2922.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="1496.2" y="2890.9" font-size="11" text-anchor="middle" font-weight="bold">01FF</text>
+<text x="1356.3" y="2866.6" font-size="13" text-anchor="middle" font-weight="bold">0000BANK = 1</text>
+<path d="M383.1 0.0L301.9 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M425.0 0.0L383.1 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M383.1 46.0L301.9 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M425.0 46.0L383.1 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 0.0L661.0 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 0.0L741.0 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 548.6L661.0 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 548.6L741.0 548.6" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 548.6L661.0 240.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 548.6L741.0 548.6" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 640.1L661.0 286.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 640.1L741.0 640.1" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 731.5L661.0 840.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 731.5L741.0 731.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 2194.5L661.0 886.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 2194.5L741.0 2194.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 2194.5L661.0 1486.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 2194.5L741.0 2194.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 2560.2L661.0 1532.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 2560.2L741.0 2560.2" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 2560.2L661.0 1966.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 2560.2L741.0 2560.2" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M741.0 2834.6L661.0 2012.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M784.1 2834.6L741.0 2834.6" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M902.1 640.1L982.1 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M982.1 0.0L1024.6 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M902.1 731.5L982.1 230.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M982.1 230.0L1024.6 230.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M902.1 2834.6L983.9 2234.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M983.9 2234.0L1024.6 2234.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M902.1 2926.0L983.9 2372.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M983.9 2372.0L1024.6 2372.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 0.0L1238.3 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 46.0L1238.3 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 46.0L1238.3 600.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 92.0L1238.3 646.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 92.0L1238.3 1200.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 138.0L1238.3 1246.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2234.0L1238.3 1800.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2280.0L1238.3 1846.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2280.0L1238.3 2280.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2326.0L1238.3 2326.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2326.0L1238.3 2760.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M1142.6 2372.0L1238.3 2806.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="770.4" y="2973.7" font-size="16" text-anchor="middle" font-weight="bold">Apple //e: maincpu Memory Map</text>
+</svg>

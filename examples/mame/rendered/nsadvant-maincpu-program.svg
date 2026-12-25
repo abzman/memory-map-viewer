@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="621" height="1025" viewBox="0 -47.6 621.4 1024.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Advantage: maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="621.4" height="1024.6" fill="#fff"/>
+<path d="M218.7 0.0L218.7 89.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 0.0L336.7 89.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 0.0L336.7 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 89.0L336.7 89.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="48.9" font-size="12.5" text-anchor="middle" font-weight="bold">RAM 0</text>
+<text x="196.6" y="85.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="196.6" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M165.4 2.0Q169.4 2.0 169.4 6.0L169.4 41.5L172.4 44.5L169.4 47.5L169.4 83.0Q169.4 87.0 165.4 87.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="160.4" y="14.7" font-size="11" text-anchor="end">VIEW[1] offers the same at</text>
+<text x="160.4" y="28.2" font-size="11" text-anchor="end">4000-7FFF</text>
+<text x="160.4" y="41.7" font-size="11" text-anchor="end">VIEW[2] offers the same at</text>
+<text x="160.4" y="55.2" font-size="11" text-anchor="end">8000-BFFF</text>
+<text x="160.4" y="68.7" font-size="11" text-anchor="end">VIEW[3] offers the same at</text>
+<text x="160.4" y="82.2" font-size="11" text-anchor="end">C000-FFFF</text>
+<text x="277.7" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = 0</text>
+<path d="M218.7 163.0L218.7 209.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 163.0L336.7 209.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 163.0L336.7 163.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 209.0L336.7 209.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="190.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM 1</text>
+<text x="196.6" y="205.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="196.6" y="173.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="277.7" y="149.6" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = 1</text>
+<path d="M218.7 283.0L218.7 329.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 283.0L336.7 329.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 283.0L336.7 283.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 329.0L336.7 329.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="310.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM 2</text>
+<text x="196.6" y="325.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="196.6" y="293.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="277.7" y="269.6" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = 2</text>
+<path d="M218.7 403.0L218.7 449.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 403.0L336.7 449.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 403.0L336.7 403.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 449.0L336.7 449.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="430.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM 3</text>
+<text x="196.6" y="445.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="196.6" y="413.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="277.7" y="389.6" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = 3</text>
+<path d="M218.7 523.0L218.7 569.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 523.0L336.7 569.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 523.0L336.7 523.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 569.0L336.7 569.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="550.4" font-size="12.5" text-anchor="middle" font-weight="bold">VRAM LO</text>
+<text x="196.6" y="565.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="196.6" y="533.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="277.7" y="509.6" font-size="13" text-anchor="middle" font-weight="bold">LO</text>
+<text x="277.7" y="494.0" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = VIEW DISPLAY</text>
+<rect x="218.7" y="643.0" width="118.0" height="46.0" fill="url(#hatch)"/>
+<path d="M218.7 643.0L218.7 689.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 643.0L336.7 689.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 643.0L336.7 643.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 689.0L336.7 689.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="233.8" y="650.5" width="87.9" height="31.0" fill="#fff"/>
+<text x="277.7" y="663.2" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF</text>
+<text x="277.7" y="677.7" font-size="12.5" text-anchor="middle" font-weight="bold">0000-0FFF</text>
+<path d="M218.7 689.0L218.7 735.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 689.0L336.7 735.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 689.0L336.7 689.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 735.0L336.7 735.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="716.4" font-size="12.5" text-anchor="middle" font-weight="bold">VRAM HI</text>
+<text x="196.6" y="686.1" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="196.6" y="699.7" font-size="11" text-anchor="middle" font-weight="bold">0FFF</text>
+<path d="M181.4 689.0L211.7 689.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="196.6" y="653.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="196.6" y="731.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="277.7" y="629.6" font-size="13" text-anchor="middle" font-weight="bold">HI</text>
+<text x="277.7" y="614.0" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = VIEW DISPLAY</text>
+<rect x="218.7" y="809.0" width="118.0" height="46.0" fill="url(#hatch)"/>
+<path d="M218.7 809.0L218.7 855.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 809.0L336.7 855.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 809.0L336.7 809.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 855.0L336.7 855.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="233.8" y="816.5" width="87.9" height="31.0" fill="#fff"/>
+<text x="277.7" y="829.2" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF</text>
+<text x="277.7" y="843.7" font-size="12.5" text-anchor="middle" font-weight="bold">0000-07FF</text>
+<path d="M218.7 855.0L218.7 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M336.7 855.0L336.7 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 855.0L336.7 855.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M218.7 901.0L336.7 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="277.7" y="882.4" font-size="12.5" text-anchor="middle" font-weight="bold">BOOTROM</text>
+<text x="196.6" y="852.1" font-size="11" text-anchor="middle" font-weight="bold">0800</text>
+<text x="196.6" y="865.7" font-size="11" text-anchor="middle" font-weight="bold">07FF</text>
+<path d="M181.4 855.0L211.7 855.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="196.6" y="819.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="196.6" y="897.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="277.7" y="795.6" font-size="13" text-anchor="middle" font-weight="bold">VIEW[0] = VIEW BOOT</text>
+<path d="M436.3 0.0L436.3 225.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M554.3 0.0L554.3 225.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 0.0L554.3 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 225.2L554.3 225.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="495.3" y="109.8" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED</text>
+<text x="495.3" y="124.3" font-size="12.5" text-anchor="middle" font-weight="bold">BY VIEW[3]</text>
+<path d="M436.3 225.2L436.3 450.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M554.3 225.2L554.3 450.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 225.2L554.3 225.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 450.5L554.3 450.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="495.3" y="335.1" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED</text>
+<text x="495.3" y="349.6" font-size="12.5" text-anchor="middle" font-weight="bold">BY VIEW[2]</text>
+<path d="M436.3 450.5L436.3 675.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M554.3 450.5L554.3 675.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 450.5L554.3 450.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 675.8L554.3 675.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="495.3" y="560.3" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED</text>
+<text x="495.3" y="574.8" font-size="12.5" text-anchor="middle" font-weight="bold">BY VIEW[1]</text>
+<path d="M436.3 675.8L436.3 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M554.3 675.8L554.3 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 675.8L554.3 675.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M436.3 901.0L554.3 901.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="495.3" y="785.6" font-size="12.5" text-anchor="middle" font-weight="bold">SWITCHED</text>
+<text x="495.3" y="800.1" font-size="12.5" text-anchor="middle" font-weight="bold">BY VIEW[0]</text>
+<text x="577.3" y="222.3" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="577.3" y="236.0" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M561.3 225.2L593.4 225.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="577.3" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="577.3" y="897.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="577.3" y="447.6" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="577.3" y="461.2" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M561.3 450.5L593.4 450.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="577.3" y="672.8" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="577.3" y="686.5" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M561.3 675.8L593.4 675.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="495.3" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 MEMORY</text>
+<path d="M436.3 675.8L336.7 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M436.3 901.0L336.7 89.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="310.7" y="948.7" font-size="16" text-anchor="middle" font-weight="bold">Advantage: maincpu Memory Map</text>
+</svg>

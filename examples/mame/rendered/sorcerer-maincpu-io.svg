@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="344" viewBox="0 -67.6 332.5 343.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Sorcerer: maincpu I/O Port Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="332.5" height="343.6" fill="#fff"/>
+<path d="M72.5 143.5L72.5 200.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M308.5 143.5L308.5 200.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 200.0L308.5 200.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 0.0L72.5 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 0.0L308.5 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 0.0L308.5 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 34.0L308.5 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="21.4" font-size="12.5" text-anchor="middle" font-weight="bold">CENT STATUS IN</text>
+<path d="M190.5 0.0L190.5 34.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="21.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORTFF</text>
+<path d="M72.5 34.0L72.5 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 34.0L308.5 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 34.0L308.5 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 68.0L308.5 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="55.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORTFE</text>
+<path d="M72.5 68.0L72.5 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 68.0L308.5 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 68.0L308.5 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 102.0L308.5 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="89.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORTFD</text>
+<path d="M72.5 102.0L72.5 143.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 102.0L308.5 143.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 102.0L308.5 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 143.5L308.5 143.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="119.9" font-size="12.5" text-anchor="middle" font-weight="bold">UART (AY31015)</text>
+<text x="131.5" y="134.4" font-size="12.5" text-anchor="middle" font-weight="bold">RECEIVE</text>
+<path d="M190.5 102.0L190.5 143.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="119.9" font-size="12.5" text-anchor="middle" font-weight="bold">UART (AY31015)</text>
+<text x="249.5" y="134.4" font-size="12.5" text-anchor="middle" font-weight="bold">TRANSMIT</text>
+<text x="46.7" y="20.9" font-size="11" text-anchor="middle" font-weight="bold">FF</text>
+<text x="46.7" y="54.9" font-size="11" text-anchor="middle" font-weight="bold">FE</text>
+<text x="46.7" y="88.9" font-size="11" text-anchor="middle" font-weight="bold">FD</text>
+<text x="46.7" y="126.7" font-size="11" text-anchor="middle" font-weight="bold">FC</text>
+<text x="46.7" y="175.7" font-size="11" text-anchor="middle" font-weight="bold">00–FB</text>
+<text x="131.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">IN</text>
+<text x="249.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">OUT</text>
+<text x="190.5" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 PORTS</text>
+<text x="166.2" y="247.7" font-size="16" text-anchor="middle" font-weight="bold">Sorcerer: maincpu I/O Port Map</text>
+</svg>

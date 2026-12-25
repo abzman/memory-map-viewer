@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="1024" viewBox="0 -47.6 467.0 1023.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Double Dragon (World set 1): sub Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="467.0" height="1023.6" fill="#fff"/>
+<path d="M78.9 450.0L78.9 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 450.0L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 900.0L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 0.0L78.9 443.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 0.0L196.9 443.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 0.0L196.9 0.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="137.9" y="679.4" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M78.9 443.0L78.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 443.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 443.0L196.9 443.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 450.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="43.4" y="457.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="43.4" y="470.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M28.0 460.0L58.9 460.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 450.0L72.9 450.0L63.9 460.0L59.9 460.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="430.1" font-size="11" text-anchor="middle" font-weight="bold">8200</text>
+<text x="43.4" y="443.7" font-size="11" text-anchor="middle" font-weight="bold">81FF</text>
+<path d="M28.0 433.0L58.9 433.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 443.0L72.9 443.0L63.9 433.0L59.9 433.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="43.4" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="137.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">HD63701Y0 MEMORY</text>
+<path d="M284.3 423.5L284.3 469.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M402.3 423.5L402.3 469.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M284.3 423.5L402.3 423.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M284.3 469.5L402.3 469.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="343.3" y="450.9" font-size="12.5" text-anchor="middle" font-weight="bold">COMRAM</text>
+<text x="424.2" y="466.4" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="424.2" y="434.4" font-size="11" text-anchor="middle" font-weight="bold">81FF</text>
+<path d="M196.9 443.0L284.3 423.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 450.0L284.3 469.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="233.5" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Double Dragon (World set 1): sub Memory Map</text>
+</svg>

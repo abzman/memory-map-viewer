@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="1024" viewBox="0 -47.6 459.6 1023.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>ColecoVision (NTSC): maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="459.6" height="1023.6" fill="#fff"/>
+<path d="M78.9 562.5L78.9 787.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 562.5L196.9 787.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="137.9" y="679.4" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M78.9 0.0L78.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 0.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 0.0L196.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 450.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="137.9" y="229.4" font-size="12.5" text-anchor="middle" font-weight="bold">CART</text>
+<rect x="78.9" y="450.0" width="118.0" height="98.4" fill="url(#hatch)"/>
+<path d="M78.9 450.0L78.9 548.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 450.0L196.9 548.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 450.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 548.4L196.9 548.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="94.0" y="483.7" width="87.9" height="31.0" fill="#fff"/>
+<text x="137.9" y="496.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF</text>
+<text x="137.9" y="510.9" font-size="12.5" text-anchor="middle" font-weight="bold">6000-63FF</text>
+<path d="M78.9 548.4L78.9 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 548.4L196.9 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 548.4L196.9 548.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 562.5L196.9 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="137.9" y="558.8" font-size="9.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M78.9 787.5L78.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 787.5L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 787.5L196.9 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 900.0L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="137.9" y="848.2" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<text x="43.4" y="447.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="43.4" y="460.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M28.0 450.0L58.9 450.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="43.4" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="43.4" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="43.4" y="566.1" font-size="11" text-anchor="middle" font-weight="bold">6000</text>
+<text x="43.4" y="579.7" font-size="11" text-anchor="middle" font-weight="bold">5FFF</text>
+<path d="M28.0 569.0L58.9 569.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 562.5L72.9 562.5L63.9 569.0L59.9 569.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="539.1" font-size="11" text-anchor="middle" font-weight="bold">6400</text>
+<text x="43.4" y="552.7" font-size="11" text-anchor="middle" font-weight="bold">63FF</text>
+<path d="M28.0 542.0L58.9 542.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 548.4L72.9 548.4L63.9 542.0L59.9 542.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="784.6" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="43.4" y="798.2" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<path d="M28.0 787.5L58.9 787.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="137.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 MEMORY</text>
+<path d="M276.9 532.5L276.9 578.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M394.9 532.5L394.9 578.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 532.5L394.9 532.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 578.5L394.9 578.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="335.9" y="559.9" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<text x="416.7" y="575.4" font-size="11" text-anchor="middle" font-weight="bold">6000</text>
+<text x="416.7" y="543.4" font-size="11" text-anchor="middle" font-weight="bold">63FF</text>
+<path d="M196.9 548.4L276.9 532.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 562.5L276.9 578.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="229.8" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">ColecoVision (NTSC): maincpu Memory Map</text>
+</svg>

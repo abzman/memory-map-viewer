@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="318" height="344" viewBox="0 -67.6 318.4 343.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Osborne-1: maincpu I/O Port Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="318.4" height="343.6" fill="#fff"/>
+<path d="M58.4 0.0L58.4 166.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M294.4 0.0L294.4 166.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M58.4 0.0L294.4 0.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M58.4 166.0L58.4 200.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M294.4 166.0L294.4 200.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M58.4 166.0L294.4 166.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M58.4 200.0L294.4 200.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="117.4" y="187.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M176.4 166.0L176.4 200.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="235.4" y="187.4" font-size="12.5" text-anchor="middle" font-weight="bold">BANKSWITCH</text>
+<text x="39.7" y="186.9" font-size="11" text-anchor="middle" font-weight="bold">0–3</text>
+<text x="39.7" y="86.9" font-size="11" text-anchor="middle" font-weight="bold">4–F</text>
+<text x="117.4" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">IN</text>
+<text x="235.4" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">OUT</text>
+<text x="176.4" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 PORTS</text>
+<text x="159.2" y="247.7" font-size="16" text-anchor="middle" font-weight="bold">Osborne-1: maincpu I/O Port Map</text>
+</svg>

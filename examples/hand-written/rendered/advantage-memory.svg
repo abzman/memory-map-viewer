@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1232" height="1132" viewBox="0 -47.6 1232.0 1131.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Advantage Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="1232.0" height="1131.6" fill="#fff"/>
+<path d="M67.1 0.0L67.1 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 0.0L185.1 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 0.0L185.1 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 235.0L185.1 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="114.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="126.1" y="129.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 0</text>
+<path d="M67.1 235.0L67.1 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 235.0L185.1 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 235.0L185.1 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 470.0L185.1 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="356.9" font-size="12.5" text-anchor="middle" font-weight="bold">BOOT PROM</text>
+<path d="M67.1 470.0L67.1 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 470.0L185.1 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 470.0L185.1 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 705.0L185.1 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="584.7" font-size="12.5" text-anchor="middle" font-weight="bold">DISPLAY RAM</text>
+<text x="126.1" y="599.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 9</text>
+<path d="M67.1 705.0L67.1 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 705.0L185.1 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 705.0L185.1 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 940.0L185.1 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="819.7" font-size="12.5" text-anchor="middle" font-weight="bold">DISPLAY RAM</text>
+<text x="126.1" y="834.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 8</text>
+<text x="44.1" y="232.1" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="44.1" y="245.7" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M28.0 235.0L60.1 235.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="44.1" y="936.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="44.1" y="467.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="44.1" y="480.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M28.0 470.0L60.1 470.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="702.1" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="44.1" y="715.7" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M28.0 705.0L60.1 705.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="126.1" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">AT STARTUP</text>
+<text x="126.1" y="971.9" font-size="11" text-anchor="middle" font-weight="bold">Z80 ADDRESSES</text>
+<path d="M314.3 235.0L314.3 352.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M504.3 235.0L504.3 352.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M314.3 235.0L504.3 235.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M314.3 352.5L504.3 352.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="409.3" y="290.9" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<text x="409.3" y="305.4" font-size="12.5" text-anchor="middle" font-weight="bold">PAGES A-B</text>
+<path d="M314.3 470.0L314.3 705.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M504.3 470.0L504.3 705.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M314.3 470.0L504.3 470.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M314.3 705.0L504.3 705.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="409.3" y="584.7" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<text x="409.3" y="599.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGES 4-7</text>
+<path d="M314.3 0.0L314.3 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 0.0L504.3 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 0.0L504.3 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 235.0L504.3 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="107.4" font-size="12.5" text-anchor="middle" font-weight="bold">BOOT PROM</text>
+<text x="409.3" y="121.9" font-size="12.5" text-anchor="middle" font-weight="bold">PAGES C-F</text>
+<text x="409.3" y="136.4" font-size="12.5" text-anchor="middle" font-weight="bold">(2K, REPEATED)</text>
+<path d="M314.3 352.5L314.3 411.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 352.5L504.3 411.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 352.5L504.3 352.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 411.2L504.3 411.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="379.1" font-size="12.5" text-anchor="middle" font-weight="bold">DISPLAY RAM PAGE 9</text>
+<text x="409.3" y="393.6" font-size="12.5" text-anchor="middle" font-weight="bold">(4K, REPEATED 4 TIMES)</text>
+<path d="M314.3 411.2L314.3 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 411.2L504.3 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 411.2L504.3 411.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 470.0L504.3 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="445.1" font-size="12.5" text-anchor="middle" font-weight="bold">DISPLAY RAM PAGE 8</text>
+<path d="M314.3 881.2L314.3 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 881.2L504.3 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 881.2L504.3 881.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 940.0L504.3 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="915.1" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM PAGE 0</text>
+<path d="M314.3 822.5L314.3 881.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 822.5L504.3 881.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 822.5L504.3 822.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 881.2L504.3 881.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="856.3" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM PAGE 1</text>
+<path d="M314.3 763.8L314.3 822.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 763.8L504.3 822.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 763.8L504.3 763.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 822.5L504.3 822.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="797.6" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM PAGE 2</text>
+<path d="M314.3 705.0L314.3 763.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M504.3 705.0L504.3 763.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 705.0L504.3 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M314.3 763.8L504.3 763.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="409.3" y="738.8" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM PAGE 3</text>
+<text x="288.2" y="232.1" font-size="11" text-anchor="middle" font-weight="bold">30000</text>
+<text x="288.2" y="245.7" font-size="11" text-anchor="middle" font-weight="bold">2FFFF</text>
+<path d="M269.1 235.0L307.3 235.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">3FFFF</text>
+<text x="288.2" y="408.3" font-size="11" text-anchor="middle" font-weight="bold">24000</text>
+<text x="288.2" y="422.0" font-size="11" text-anchor="middle" font-weight="bold">23FFF</text>
+<path d="M269.1 411.2L307.3 411.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="349.6" font-size="11" text-anchor="middle" font-weight="bold">28000</text>
+<text x="288.2" y="363.2" font-size="11" text-anchor="middle" font-weight="bold">27FFF</text>
+<path d="M269.1 352.5L307.3 352.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="467.1" font-size="11" text-anchor="middle" font-weight="bold">20000</text>
+<text x="288.2" y="480.7" font-size="11" text-anchor="middle" font-weight="bold">1FFFF</text>
+<path d="M269.1 470.0L307.3 470.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="702.1" font-size="11" text-anchor="middle" font-weight="bold">10000</text>
+<text x="288.2" y="715.7" font-size="11" text-anchor="middle" font-weight="bold">0FFFF</text>
+<path d="M269.1 705.0L307.3 705.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="936.9" font-size="11" text-anchor="middle" font-weight="bold">00000</text>
+<text x="288.2" y="878.3" font-size="11" text-anchor="middle" font-weight="bold">04000</text>
+<text x="288.2" y="892.0" font-size="11" text-anchor="middle" font-weight="bold">03FFF</text>
+<path d="M269.1 881.2L307.3 881.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="819.6" font-size="11" text-anchor="middle" font-weight="bold">08000</text>
+<text x="288.2" y="833.2" font-size="11" text-anchor="middle" font-weight="bold">07FFF</text>
+<path d="M269.1 822.5L307.3 822.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="288.2" y="760.8" font-size="11" text-anchor="middle" font-weight="bold">0C000</text>
+<text x="288.2" y="774.5" font-size="11" text-anchor="middle" font-weight="bold">0BFFF</text>
+<path d="M269.1 763.8L307.3 763.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="409.3" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">256K PHYSICAL SPACE</text>
+<text x="409.3" y="971.9" font-size="11" text-anchor="middle" font-weight="bold">16 PAGES OF 16K</text>
+<path d="M584.9 0.0L584.9 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M702.9 0.0L702.9 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 0.0L702.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 235.0L702.9 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="643.9" y="114.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="643.9" y="129.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 0</text>
+<path d="M584.9 235.0L584.9 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M702.9 235.0L702.9 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 235.0L702.9 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 470.0L702.9 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="643.9" y="356.9" font-size="12.5" text-anchor="middle" font-weight="bold">BOOT PROM</text>
+<path d="M584.9 470.0L584.9 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M702.9 470.0L702.9 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 470.0L702.9 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 705.0L702.9 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="643.9" y="584.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="643.9" y="599.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 0</text>
+<path d="M584.9 705.0L584.9 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M702.9 705.0L702.9 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 705.0L702.9 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M584.9 940.0L702.9 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="643.9" y="819.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="643.9" y="834.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 0</text>
+<text x="726.0" y="232.1" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="726.0" y="245.7" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M709.9 235.0L742.0 235.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="726.0" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="726.0" y="936.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="726.0" y="467.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="726.0" y="480.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M709.9 470.0L742.0 470.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="726.0" y="702.1" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="726.0" y="715.7" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M709.9 705.0L742.0 705.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M758.0 95.2Q754.0 95.2 754.0 99.2L754.0 114.5L751.0 117.5L754.0 120.5L754.0 135.8Q754.0 139.8 758.0 139.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="763.0" y="107.9" font-size="11" text-anchor="start">The boot code loads at an</text>
+<text x="763.0" y="121.4" font-size="11" text-anchor="start">address from C000 to F800,</text>
+<text x="763.0" y="134.9" font-size="11" text-anchor="start">then the PROM jumps into it.</text>
+<text x="643.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">AFTER DISK BOOT</text>
+<text x="643.9" y="971.9" font-size="11" text-anchor="middle" font-weight="bold">Z80 ADDRESSES</text>
+<path d="M985.7 0.0L985.7 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1103.7 0.0L1103.7 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 0.0L1103.7 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 235.0L1103.7 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1044.7" y="114.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="1044.7" y="129.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 3</text>
+<path d="M985.7 235.0L985.7 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1103.7 235.0L1103.7 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 235.0L1103.7 235.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 470.0L1103.7 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1044.7" y="349.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="1044.7" y="364.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 2</text>
+<path d="M985.7 470.0L985.7 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1103.7 470.0L1103.7 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 470.0L1103.7 470.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 705.0L1103.7 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1044.7" y="584.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="1044.7" y="599.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 1</text>
+<path d="M985.7 705.0L985.7 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M1103.7 705.0L1103.7 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 705.0L1103.7 705.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M985.7 940.0L1103.7 940.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1044.7" y="819.7" font-size="12.5" text-anchor="middle" font-weight="bold">MAIN RAM</text>
+<text x="1044.7" y="834.2" font-size="12.5" text-anchor="middle" font-weight="bold">PAGE 0</text>
+<text x="962.7" y="232.1" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="962.7" y="245.7" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M946.6 235.0L978.7 235.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="962.7" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="962.7" y="936.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="962.7" y="467.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="962.7" y="480.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M946.6 470.0L978.7 470.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="962.7" y="702.1" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="962.7" y="715.7" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M946.6 705.0L978.7 705.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M1115.7 108.8Q1111.7 108.8 1111.7 112.8L1111.7 114.5L1108.7 117.5L1111.7 120.5L1111.7 122.2Q1111.7 126.2 1115.7 126.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1120.7" y="121.4" font-size="11" text-anchor="start">Register A3 = 03</text>
+<path d="M1115.7 343.8Q1111.7 343.8 1111.7 347.8L1111.7 349.5L1108.7 352.5L1111.7 355.5L1111.7 357.2Q1111.7 361.2 1115.7 361.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1120.7" y="356.4" font-size="11" text-anchor="start">Register A2 = 02</text>
+<path d="M1115.7 578.8Q1111.7 578.8 1111.7 582.8L1111.7 584.5L1108.7 587.5L1111.7 590.5L1111.7 592.2Q1111.7 596.2 1115.7 596.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1120.7" y="591.4" font-size="11" text-anchor="start">Register A1 = 01</text>
+<path d="M1115.7 813.8Q1111.7 813.8 1111.7 817.8L1111.7 819.5L1108.7 822.5L1111.7 825.5L1111.7 827.2Q1111.7 831.2 1115.7 831.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="1120.7" y="826.4" font-size="11" text-anchor="start">Register A0 = 00</text>
+<text x="1044.7" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">ALL 64K MAIN RAM</text>
+<text x="1044.7" y="971.9" font-size="11" text-anchor="middle" font-weight="bold">Z80 ADDRESSES</text>
+<path d="M185.1 117.5H185.1C229.1 117.5 221.1 910.6 265.1 910.6H304.8" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M312.8 910.6l-10 -3.6v7.2z" fill="#000"/>
+<path d="M185.1 352.5H185.1C229.1 352.5 221.1 117.5 265.1 117.5H304.8" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5 3.5"/>
+<path d="M312.8 117.5l-10 -3.6v7.2z" fill="#000"/>
+<path d="M185.1 587.5H185.1C229.1 587.5 221.1 381.9 265.1 381.9H304.8" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M312.8 381.9l-10 -3.6v7.2z" fill="#000"/>
+<path d="M185.1 822.5H185.1C229.1 822.5 221.1 440.6 265.1 440.6H304.8" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5 3.5"/>
+<path d="M312.8 440.6l-10 -3.6v7.2z" fill="#000"/>
+<path d="M584.9 117.5H584.9C545.8 117.5 552.9 910.6 513.8 910.6H513.8" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M505.8 910.6l10 -3.6v7.2z" fill="#000"/>
+<path d="M584.9 352.5H584.9C545.8 352.5 552.9 117.5 513.8 117.5H513.8" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5 3.5"/>
+<path d="M505.8 117.5l10 -3.6v7.2z" fill="#000"/>
+<path d="M584.9 587.5H584.9C545.8 587.5 552.9 910.6 513.8 910.6H513.8" fill="none" stroke="#000" stroke-width="1.2"/>
+<path d="M505.8 910.6l10 -3.6v7.2z" fill="#000"/>
+<path d="M584.9 822.5H584.9C545.8 822.5 552.9 910.6 513.8 910.6H513.8" fill="none" stroke="#000" stroke-width="1.2" stroke-dasharray="5 3.5"/>
+<path d="M505.8 910.6l10 -3.6v7.2z" fill="#000"/>
+<path d="M28.0 980.0q0 9 9 9L457.3 989.0q9 0 9 9q0 -9 9 -9L895.6 989.0q9 0 9 -9" fill="none" stroke="#000" stroke-width="1.8"/>
+<text x="466.3" y="1016.3" font-size="12" text-anchor="middle" font-weight="bold">MAPPINGS SET BY THE BOOT PROM</text>
+<path d="M946.6 980.0q0 9 9 9L1066.3 989.0q9 0 9 9q0 -9 9 -9L1195.0 989.0q9 0 9 -9" fill="none" stroke="#000" stroke-width="1.8"/>
+<text x="1075.3" y="1016.3" font-size="12" text-anchor="middle" font-weight="bold">EXAMPLE OF A PROGRAM'S OWN MAPPING</text>
+<text x="616.0" y="1055.7" font-size="16" text-anchor="middle" font-weight="bold">Advantage Memory Map</text>
+</svg>

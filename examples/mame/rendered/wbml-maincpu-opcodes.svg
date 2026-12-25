@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="1075" viewBox="0 -78.8 467.0 1074.8" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Wonder Boy: Monster Land (Japan New Ver., MC-8123, 317-0043): maincpu Opcode Fetch Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-78.8" width="467.0" height="1074.8" fill="#fff"/>
+<path d="M73.2 0.0L73.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 0.0L191.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 0.0L191.2 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 46.0L191.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 3</text>
+<path d="M73.2 46.0L73.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 46.0L191.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 46.0L191.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 92.0L191.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="73.4" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 2</text>
+<path d="M73.2 92.0L73.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 92.0L191.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 92.0L191.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 138.0L191.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="119.4" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 1</text>
+<path d="M73.2 138.0L73.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 138.0L191.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 138.0L191.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 184.0L191.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="165.4" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 0</text>
+<text x="47.1" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">1C000</text>
+<text x="47.1" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">1BFFF</text>
+<path d="M28.0 46.0L66.2 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">1FFFF</text>
+<text x="47.1" y="180.9" font-size="11" text-anchor="middle" font-weight="bold">10000</text>
+<text x="47.1" y="89.1" font-size="11" text-anchor="middle" font-weight="bold">18000</text>
+<text x="47.1" y="102.7" font-size="11" text-anchor="middle" font-weight="bold">17FFF</text>
+<path d="M28.0 92.0L66.2 92.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="135.1" font-size="11" text-anchor="middle" font-weight="bold">14000</text>
+<text x="47.1" y="148.7" font-size="11" text-anchor="middle" font-weight="bold">13FFF</text>
+<path d="M28.0 138.0L66.2 138.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="132.2" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">OPCODES</text>
+<text x="132.2" y="-29.0" font-size="13" text-anchor="middle" font-weight="bold">BANKED DECRYPTED</text>
+<text x="132.2" y="-44.6" font-size="13" text-anchor="middle" font-weight="bold">BANK1D: PART OF</text>
+<path d="M73.2 854.0L73.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 854.0L191.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 854.0L191.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 900.0L191.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">AT START</text>
+<text x="51.1" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="51.1" y="864.9" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<text x="132.2" y="840.6" font-size="13" text-anchor="middle" font-weight="bold">OPCODES</text>
+<text x="132.2" y="825.0" font-size="13" text-anchor="middle" font-weight="bold">BANKED DECRYPTED</text>
+<text x="132.2" y="809.4" font-size="13" text-anchor="middle" font-weight="bold">BANK0D: PART OF</text>
+<path d="M281.9 0.0L281.9 112.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M399.9 0.0L399.9 112.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M281.9 0.0L399.9 0.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="340.9" y="60.7" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M281.9 112.5L281.9 140.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M399.9 112.5L399.9 140.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 112.5L399.9 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 140.6L399.9 140.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="340.9" y="131.0" font-size="12.5" text-anchor="middle" font-weight="bold">PALETTERAM</text>
+<path d="M281.9 140.6L281.9 168.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M399.9 140.6L399.9 168.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 140.6L399.9 140.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 168.8L399.9 168.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="340.9" y="159.1" font-size="12.5" text-anchor="middle" font-weight="bold">SPRITERAM</text>
+<path d="M281.9 168.8L281.9 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M399.9 168.8L399.9 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 168.8L399.9 168.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 225.0L399.9 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="340.9" y="201.3" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M281.9 225.0L281.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M399.9 225.0L399.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 225.0L399.9 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 450.0L399.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="340.9" y="341.9" font-size="12.5" text-anchor="middle" font-weight="bold">BANK1D</text>
+<path d="M281.9 450.0L281.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M399.9 450.0L399.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 450.0L399.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M281.9 900.0L399.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="340.9" y="679.4" font-size="12.5" text-anchor="middle" font-weight="bold">BANK0D</text>
+<text x="423.0" y="137.7" font-size="11" text-anchor="middle" font-weight="bold">D800</text>
+<text x="423.0" y="151.3" font-size="11" text-anchor="middle" font-weight="bold">D7FF</text>
+<path d="M406.9 140.6L439.0 140.6" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="423.0" y="109.6" font-size="11" text-anchor="middle" font-weight="bold">E000</text>
+<text x="423.0" y="123.2" font-size="11" text-anchor="middle" font-weight="bold">DFFF</text>
+<path d="M406.9 112.5L439.0 112.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="423.0" y="165.8" font-size="11" text-anchor="middle" font-weight="bold">D000</text>
+<text x="423.0" y="179.5" font-size="11" text-anchor="middle" font-weight="bold">CFFF</text>
+<path d="M406.9 168.8L439.0 168.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="423.0" y="222.1" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="423.0" y="235.7" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M406.9 225.0L439.0 225.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="423.0" y="447.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="423.0" y="460.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M406.9 450.0L439.0 450.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="423.0" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="423.0" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="340.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">MC8123 MEMORY</text>
+<path d="M281.9 225.0L191.2 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M281.9 450.0L191.2 184.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M281.9 450.0L191.2 854.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M281.9 900.0L191.2 900.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="233.5" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Wonder Boy: Monster Land (Japan New Ver., MC-8123,</text>
+<text x="233.5" y="967.7" font-size="16" text-anchor="middle" font-weight="bold">317-0043): maincpu Opcode Fetch Map</text>
+</svg>

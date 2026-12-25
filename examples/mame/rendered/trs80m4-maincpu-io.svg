@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="335" height="928" viewBox="0 -67.6 334.9 928.1" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>TRS-80 Model 4: maincpu I/O Port Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="334.9" height="928.1" fill="#fff"/>
+<path d="M74.9 738.5L74.9 784.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M310.9 738.5L310.9 784.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M74.9 784.5L310.9 784.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M74.9 624.5L74.9 670.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M310.9 624.5L310.9 670.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M74.9 544.5L74.9 590.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M310.9 544.5L310.9 590.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M74.9 430.5L74.9 476.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M310.9 430.5L310.9 476.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M74.9 0.0L74.9 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 0.0L310.9 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 0.0L310.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 34.0L310.9 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="21.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORT FF</text>
+<path d="M74.9 34.0L74.9 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 34.0L310.9 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 34.0L310.9 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 68.0L310.9 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="55.4" font-size="12.5" text-anchor="middle" font-weight="bold">PRINTER</text>
+<path d="M74.9 68.0L74.9 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 68.0L310.9 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 68.0L310.9 68.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 102.0L310.9 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="89.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M192.9 68.0L192.9 102.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="89.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORT F4</text>
+<path d="M74.9 102.0L74.9 136.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 102.0L310.9 136.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 102.0L310.9 102.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 136.0L310.9 136.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="123.4" font-size="12.5" text-anchor="middle" font-weight="bold">FDC (FD1793) DATA</text>
+<path d="M74.9 136.0L74.9 170.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 136.0L310.9 170.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 136.0L310.9 136.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 170.0L310.9 170.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="157.4" font-size="12.5" text-anchor="middle" font-weight="bold">FDC (FD1793) SECTOR</text>
+<path d="M74.9 170.0L74.9 204.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 170.0L310.9 204.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 170.0L310.9 170.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 204.0L310.9 204.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="191.4" font-size="12.5" text-anchor="middle" font-weight="bold">FDC (FD1793) TRACK</text>
+<path d="M74.9 204.0L74.9 245.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 204.0L310.9 245.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 204.0L310.9 204.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 245.5L310.9 245.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="229.2" font-size="12.5" text-anchor="middle" font-weight="bold">WD179X</text>
+<path d="M192.9 204.0L192.9 245.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="221.9" font-size="12.5" text-anchor="middle" font-weight="bold">FDC (FD1793)</text>
+<text x="251.9" y="236.4" font-size="12.5" text-anchor="middle" font-weight="bold">CMD</text>
+<path d="M74.9 245.5L74.9 279.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 245.5L310.9 279.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 245.5L310.9 245.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 279.5L310.9 279.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="266.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT EC</text>
+<path d="M74.9 279.5L74.9 321.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 279.5L310.9 321.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 279.5L310.9 279.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 321.0L310.9 321.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="297.4" font-size="12.5" text-anchor="middle" font-weight="bold">UART (AY31015)</text>
+<text x="133.9" y="311.9" font-size="12.5" text-anchor="middle" font-weight="bold">RECEIVE</text>
+<path d="M192.9 279.5L192.9 321.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="297.4" font-size="12.5" text-anchor="middle" font-weight="bold">UART (AY31015)</text>
+<text x="251.9" y="311.9" font-size="12.5" text-anchor="middle" font-weight="bold">TRANSMIT</text>
+<path d="M74.9 321.0L74.9 355.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 321.0L310.9 355.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 321.0L310.9 321.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 355.0L310.9 355.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="342.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORT EA</text>
+<path d="M74.9 355.0L74.9 396.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 355.0L310.9 396.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 355.0L310.9 355.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 396.5L310.9 396.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="380.2" font-size="12.5" text-anchor="middle">—</text>
+<path d="M192.9 355.0L192.9 396.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="372.9" font-size="12.5" text-anchor="middle" font-weight="bold">BRG (COM8116)</text>
+<text x="251.9" y="387.4" font-size="12.5" text-anchor="middle" font-weight="bold">STT STR</text>
+<path d="M74.9 396.5L74.9 430.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 396.5L310.9 430.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 396.5L310.9 396.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 430.5L310.9 430.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="417.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT E8</text>
+<path d="M74.9 476.5L74.9 510.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 476.5L310.9 510.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 476.5L310.9 476.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 510.5L310.9 510.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="497.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT E4</text>
+<path d="M74.9 510.5L74.9 544.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 510.5L310.9 544.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 510.5L310.9 510.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 544.5L310.9 544.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="192.9" y="531.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT E0</text>
+<path d="M74.9 590.5L74.9 624.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 590.5L310.9 624.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 590.5L310.9 590.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 624.5L310.9 624.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="611.9" font-size="12.5" text-anchor="middle">—</text>
+<path d="M192.9 590.5L192.9 624.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="611.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT 90</text>
+<path d="M74.9 670.5L74.9 704.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 670.5L310.9 704.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 670.5L310.9 670.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 704.5L310.9 704.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="691.9" font-size="12.5" text-anchor="middle">—</text>
+<path d="M192.9 670.5L192.9 704.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="691.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT 88</text>
+<path d="M74.9 704.5L74.9 738.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M310.9 704.5L310.9 738.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 704.5L310.9 704.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M74.9 738.5L310.9 738.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="133.9" y="725.9" font-size="12.5" text-anchor="middle">—</text>
+<path d="M192.9 704.5L192.9 738.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="251.9" y="725.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT 84</text>
+<text x="48.0" y="20.9" font-size="11" text-anchor="middle" font-weight="bold">FC–FF</text>
+<text x="48.0" y="54.9" font-size="11" text-anchor="middle" font-weight="bold">F8–FB</text>
+<text x="48.0" y="88.9" font-size="11" text-anchor="middle" font-weight="bold">F4–F7</text>
+<text x="48.0" y="122.9" font-size="11" text-anchor="middle" font-weight="bold">F3</text>
+<text x="48.0" y="156.9" font-size="11" text-anchor="middle" font-weight="bold">F2</text>
+<text x="48.0" y="190.9" font-size="11" text-anchor="middle" font-weight="bold">F1</text>
+<text x="48.0" y="228.7" font-size="11" text-anchor="middle" font-weight="bold">F0</text>
+<text x="48.0" y="266.4" font-size="11" text-anchor="middle" font-weight="bold">EC–EF</text>
+<text x="48.0" y="304.2" font-size="11" text-anchor="middle" font-weight="bold">EB</text>
+<text x="48.0" y="341.9" font-size="11" text-anchor="middle" font-weight="bold">EA</text>
+<text x="48.0" y="379.7" font-size="11" text-anchor="middle" font-weight="bold">E9</text>
+<text x="48.0" y="417.4" font-size="11" text-anchor="middle" font-weight="bold">E8</text>
+<text x="48.0" y="497.4" font-size="11" text-anchor="middle" font-weight="bold">E4</text>
+<text x="48.0" y="531.4" font-size="11" text-anchor="middle" font-weight="bold">E0–E3</text>
+<text x="48.0" y="611.4" font-size="11" text-anchor="middle" font-weight="bold">90–93</text>
+<text x="48.0" y="691.4" font-size="11" text-anchor="middle" font-weight="bold">88–89</text>
+<text x="48.0" y="725.4" font-size="11" text-anchor="middle" font-weight="bold">84–87</text>
+<text x="48.0" y="765.4" font-size="11" text-anchor="middle" font-weight="bold">00–83</text>
+<text x="48.0" y="651.4" font-size="11" text-anchor="middle" font-weight="bold">8A–8F</text>
+<text x="48.0" y="571.4" font-size="11" text-anchor="middle" font-weight="bold">94–DF</text>
+<text x="48.0" y="457.4" font-size="11" text-anchor="middle" font-weight="bold">E5–E7</text>
+<text x="133.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">IN</text>
+<text x="251.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">OUT</text>
+<text x="192.9" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 PORTS</text>
+<text x="167.5" y="832.2" font-size="16" text-anchor="middle" font-weight="bold">TRS-80 Model 4: maincpu I/O Port Map</text>
+</svg>

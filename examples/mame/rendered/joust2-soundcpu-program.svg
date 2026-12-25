@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="585" height="1024" viewBox="0 -47.6 584.9 1023.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Joust 2 - Survival of the Fittest (revision 2): soundcpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="584.9" height="1023.6" fill="#fff"/>
+<path d="M204.2 787.5L204.2 895.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M322.2 787.5L322.2 895.5" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M204.2 112.5L204.2 675.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M322.2 112.5L322.2 675.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="263.2" y="398.2" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M204.2 0.0L204.2 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M322.2 0.0L322.2 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 0.0L322.2 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 112.5L322.2 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="263.2" y="60.7" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M204.2 675.0L204.2 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M322.2 675.0L322.2 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 675.0L322.2 675.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 787.5L322.2 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="263.2" y="735.7" font-size="12.5" text-anchor="middle" font-weight="bold">PIA 2 (PIA6821)</text>
+<path d="M204.2 895.5L204.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M322.2 895.5L322.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 895.5L322.2 895.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M204.2 900.0L322.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="168.2" y="109.6" font-size="11" text-anchor="middle" font-weight="bold">E000</text>
+<text x="168.2" y="123.2" font-size="11" text-anchor="middle" font-weight="bold">DFFF</text>
+<path d="M152.1 112.5L184.2 112.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="168.2" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="168.2" y="908.4" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<path d="M202.2 900.0L198.2 900.0L189.2 904.5L185.2 904.5" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="168.2" y="784.6" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="168.2" y="798.2" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<path d="M152.1 787.5L184.2 787.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="168.2" y="672.1" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="168.2" y="685.7" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M152.1 675.0L184.2 675.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="168.2" y="880.6" font-size="11" text-anchor="middle" font-weight="bold">0100</text>
+<text x="168.2" y="894.2" font-size="11" text-anchor="middle" font-weight="bold">00FF</text>
+<path d="M152.1 883.5L184.2 883.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M202.2 895.5L198.2 895.5L189.2 883.5L185.2 883.5" fill="none" stroke="#000" stroke-width="0.7"/>
+<path d="M136.1 722.5Q140.1 722.5 140.1 726.5L140.1 728.2L143.1 731.2L140.1 734.2L140.1 736.0Q140.1 740.0 136.1 740.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="131.1" y="735.2" font-size="11" text-anchor="end">2000-2003, repeated</text>
+<text x="263.2" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">M6808 MEMORY</text>
+<path d="M402.2 808.0L402.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M520.2 808.0L520.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M402.2 808.0L520.2 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M402.2 854.0L520.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="461.2" y="835.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M402.2 854.0L402.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M520.2 854.0L520.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M402.2 854.0L520.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M402.2 900.0L520.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="461.2" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<text x="542.1" y="851.1" font-size="11" text-anchor="middle" font-weight="bold">0080</text>
+<text x="542.1" y="864.7" font-size="11" text-anchor="middle" font-weight="bold">007F</text>
+<path d="M527.2 854.0L556.9 854.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="542.1" y="818.9" font-size="11" text-anchor="middle" font-weight="bold">00FF</text>
+<text x="542.1" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="461.2" y="794.6" font-size="13" text-anchor="middle" font-weight="bold">RAM DETAIL</text>
+<path d="M322.2 895.5L402.2 808.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M322.2 900.0L402.2 900.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="292.5" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Joust 2 - Survival of the Fittest (revision 2): soundcpu Memory Map</text>
+</svg>

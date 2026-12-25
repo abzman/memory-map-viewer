@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="754" viewBox="0 -67.6 416.3 753.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Kaypro 4/84: maincpu I/O Port Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="416.3" height="753.6" fill="#fff"/>
+<path d="M72.5 228.0L72.5 274.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M308.5 228.0L308.5 274.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 80.0L72.5 126.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M308.5 80.0L308.5 126.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 0.0L72.5 46.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M308.5 0.0L308.5 46.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 0.0L308.5 0.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M72.5 46.0L72.5 80.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 46.0L308.5 80.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 46.0L308.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 80.0L308.5 80.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="67.4" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484 87</text>
+<path d="M190.5 46.0L190.5 80.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="67.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M72.5 126.0L72.5 160.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 126.0L308.5 160.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 126.0L308.5 126.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 160.0L308.5 160.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="147.4" font-size="12.5" text-anchor="middle" font-weight="bold">RTC</text>
+<path d="M72.5 160.0L72.5 194.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 160.0L308.5 194.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 160.0L308.5 160.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 194.0L308.5 194.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="181.4" font-size="12.5" text-anchor="middle" font-weight="bold">Z80PIO</text>
+<path d="M72.5 194.0L72.5 228.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 194.0L308.5 228.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 194.0L308.5 194.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 228.0L308.5 228.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="215.4" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484 VIDEORAM</text>
+<path d="M72.5 274.0L72.5 315.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 274.0L308.5 315.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 274.0L308.5 274.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 315.5L308.5 315.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="299.2" font-size="12.5" text-anchor="middle" font-weight="bold">CRTC (MC6845)</text>
+<path d="M190.5 274.0L190.5 315.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="291.9" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484</text>
+<text x="249.5" y="306.4" font-size="12.5" text-anchor="middle" font-weight="bold">REGISTER</text>
+<path d="M72.5 315.5L72.5 357.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 315.5L308.5 357.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 315.5L308.5 315.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 357.0L308.5 357.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="333.4" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484</text>
+<text x="131.5" y="347.9" font-size="12.5" text-anchor="middle" font-weight="bold">STATUS</text>
+<path d="M190.5 315.5L190.5 357.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="333.4" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484</text>
+<text x="249.5" y="347.9" font-size="12.5" text-anchor="middle" font-weight="bold">INDEX</text>
+<path d="M72.5 357.0L72.5 391.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 357.0L308.5 391.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 357.0L308.5 357.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 391.0L308.5 391.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="378.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M190.5 357.0L190.5 391.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="378.4" font-size="12.5" text-anchor="middle" font-weight="bold">CENT DATA OUT</text>
+<path d="M72.5 391.0L72.5 425.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 391.0L308.5 425.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 391.0L308.5 391.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 425.0L308.5 425.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="412.4" font-size="12.5" text-anchor="middle" font-weight="bold">KAYPRO484 SYSTEM PORT</text>
+<path d="M72.5 425.0L72.5 459.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 425.0L308.5 459.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 425.0L308.5 425.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 459.0L308.5 459.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="446.4" font-size="12.5" text-anchor="middle" font-weight="bold">FDC (FD1793)</text>
+<path d="M72.5 459.0L72.5 493.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 459.0L308.5 493.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 459.0L308.5 459.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 493.0L308.5 493.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="480.4" font-size="12.5" text-anchor="middle" font-weight="bold">SIO 2 BA CD</text>
+<path d="M72.5 493.0L72.5 534.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 493.0L308.5 534.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 493.0L308.5 493.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 534.5L308.5 534.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="518.2" font-size="12.5" text-anchor="middle">—</text>
+<path d="M190.5 493.0L190.5 534.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="510.9" font-size="12.5" text-anchor="middle" font-weight="bold">BRG</text>
+<text x="249.5" y="525.4" font-size="12.5" text-anchor="middle" font-weight="bold">(COM8116) STT</text>
+<path d="M72.5 534.5L72.5 568.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 534.5L308.5 568.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 534.5L308.5 534.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 568.5L308.5 568.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="190.5" y="555.9" font-size="12.5" text-anchor="middle" font-weight="bold">SIO 1 CD BA</text>
+<path d="M72.5 568.5L72.5 610.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M308.5 568.5L308.5 610.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 568.5L308.5 568.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M72.5 610.0L308.5 610.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="131.5" y="593.7" font-size="12.5" text-anchor="middle">—</text>
+<path d="M190.5 568.5L190.5 610.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="249.5" y="586.4" font-size="12.5" text-anchor="middle" font-weight="bold">BRG</text>
+<text x="249.5" y="600.9" font-size="12.5" text-anchor="middle" font-weight="bold">(COM8116) STR</text>
+<text x="46.7" y="66.9" font-size="11" text-anchor="middle" font-weight="bold">87</text>
+<text x="46.7" y="146.9" font-size="11" text-anchor="middle" font-weight="bold">24–27</text>
+<text x="46.7" y="180.9" font-size="11" text-anchor="middle" font-weight="bold">20–23</text>
+<text x="46.7" y="214.9" font-size="11" text-anchor="middle" font-weight="bold">1F</text>
+<text x="46.7" y="298.7" font-size="11" text-anchor="middle" font-weight="bold">1D</text>
+<text x="46.7" y="340.2" font-size="11" text-anchor="middle" font-weight="bold">1C</text>
+<text x="46.7" y="377.9" font-size="11" text-anchor="middle" font-weight="bold">18–1B</text>
+<text x="46.7" y="411.9" font-size="11" text-anchor="middle" font-weight="bold">14–17</text>
+<text x="46.7" y="445.9" font-size="11" text-anchor="middle" font-weight="bold">10–13</text>
+<text x="46.7" y="479.9" font-size="11" text-anchor="middle" font-weight="bold">0C–0F</text>
+<text x="46.7" y="517.7" font-size="11" text-anchor="middle" font-weight="bold">08–0B</text>
+<text x="46.7" y="555.4" font-size="11" text-anchor="middle" font-weight="bold">04–07</text>
+<text x="46.7" y="593.2" font-size="11" text-anchor="middle" font-weight="bold">00–03</text>
+<text x="46.7" y="254.9" font-size="11" text-anchor="middle" font-weight="bold">1E</text>
+<text x="46.7" y="106.9" font-size="11" text-anchor="middle" font-weight="bold">28–86</text>
+<text x="46.7" y="26.9" font-size="11" text-anchor="middle" font-weight="bold">88–FF</text>
+<path d="M320.5 134.2Q316.5 134.2 316.5 138.2L316.5 140.0L313.5 143.0L316.5 146.0L316.5 147.8Q316.5 151.8 320.5 151.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="325.5" y="146.9" font-size="11" text-anchor="start">24, repeated</text>
+<text x="131.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">IN</text>
+<text x="249.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">OUT</text>
+<text x="190.5" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 PORTS</text>
+<text x="208.1" y="657.7" font-size="16" text-anchor="middle" font-weight="bold">Kaypro 4/84: maincpu I/O Port Map</text>
+</svg>

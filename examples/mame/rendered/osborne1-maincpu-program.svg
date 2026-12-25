@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="1024" viewBox="0 -47.6 448.4 1023.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Osborne-1: maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="448.4" height="1023.6" fill="#fff"/>
+<path d="M65.9 0.0L65.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M183.9 0.0L183.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 0.0L183.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 46.0L183.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">ATTRRAM</text>
+<text x="43.4" y="42.9" font-size="11" text-anchor="middle" font-weight="bold">F000</text>
+<text x="43.4" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="124.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">VRAM VIEW = 0</text>
+<rect x="65.9" y="716.0" width="118.0" height="46.0" fill="url(#hatch)"/>
+<path d="M65.9 716.0L65.9 762.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M183.9 716.0L183.9 762.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 716.0L183.9 716.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 762.0L183.9 762.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="85.1" y="723.5" width="79.5" height="31.0" fill="#fff"/>
+<text x="124.9" y="736.2" font-size="12.5" text-anchor="middle" font-weight="bold">MIRROR OF</text>
+<text x="124.9" y="750.7" font-size="12.5" text-anchor="middle" font-weight="bold">2000-2FFF</text>
+<path d="M65.9 762.0L65.9 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M183.9 762.0L183.9 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 762.0L183.9 762.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 808.0L183.9 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="782.2" font-size="12.5" text-anchor="middle" font-weight="bold">BANK2</text>
+<text x="124.9" y="796.7" font-size="12.5" text-anchor="middle" font-weight="bold">PERIPHERALS</text>
+<rect x="65.9" y="808.0" width="118.0" height="46.0" fill="url(#hatch)"/>
+<path d="M65.9 808.0L65.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M183.9 808.0L183.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 808.0L183.9 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 854.0L183.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="85.1" y="815.5" width="79.5" height="31.0" fill="#fff"/>
+<text x="124.9" y="828.2" font-size="12.5" text-anchor="middle" font-weight="bold">MIRROR OF</text>
+<text x="124.9" y="842.7" font-size="12.5" text-anchor="middle" font-weight="bold">0000-0FFF</text>
+<path d="M65.9 854.0L65.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M183.9 854.0L183.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 854.0L183.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M65.9 900.0L183.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="124.9" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<text x="43.7" y="759.1" font-size="11" text-anchor="middle" font-weight="bold">3000</text>
+<text x="43.7" y="772.7" font-size="11" text-anchor="middle" font-weight="bold">2FFF</text>
+<path d="M28.6 762.0L58.9 762.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="43.7" y="726.9" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<text x="43.7" y="851.1" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="43.7" y="864.7" font-size="11" text-anchor="middle" font-weight="bold">0FFF</text>
+<path d="M28.6 854.0L58.9 854.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="43.7" y="805.1" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="43.7" y="818.7" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<path d="M28.6 808.0L58.9 808.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="43.7" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="124.9" y="702.6" font-size="13" text-anchor="middle" font-weight="bold">ROM VIEW = 0</text>
+<path d="M263.9 0.0L263.9 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M381.9 0.0L381.9 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M263.9 0.0L381.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M263.9 56.2L381.9 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="322.9" y="18.1" font-size="12.5" text-anchor="middle" font-weight="bold">READ MAINRAM</text>
+<text x="322.9" y="32.6" font-size="12.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="322.9" y="47.1" font-size="12.5" text-anchor="middle" font-weight="bold">VIDEORAM</text>
+<path d="M263.9 56.2L263.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M381.9 56.2L381.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M263.9 56.2L381.9 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M263.9 900.0L381.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="322.9" y="482.6" font-size="12.5" text-anchor="middle" font-weight="bold">MAINRAM</text>
+<text x="404.6" y="53.3" font-size="11" text-anchor="middle" font-weight="bold">F000</text>
+<text x="404.6" y="67.0" font-size="11" text-anchor="middle" font-weight="bold">EFFF</text>
+<path d="M388.9 56.2L420.4 56.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="404.6" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="404.6" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="322.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 MEMORY</text>
+<path d="M263.9 0.0L183.9 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M263.9 56.2L183.9 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M263.9 675.0L183.9 716.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M263.9 900.0L183.9 900.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="224.2" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Osborne-1: maincpu Memory Map</text>
+</svg>

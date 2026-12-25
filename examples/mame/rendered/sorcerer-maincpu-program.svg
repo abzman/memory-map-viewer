@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="1024" viewBox="0 -47.6 464.1 1023.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Sorcerer: maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="464.1" height="1023.6" fill="#fff"/>
+<path d="M67.1 0.0L67.1 28.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 0.0L185.1 28.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 0.0L185.1 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 28.1L185.1 28.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="18.5" font-size="12.5" text-anchor="middle" font-weight="bold">RAM AND ROM</text>
+<path d="M67.1 28.1L67.1 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 28.1L185.1 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 28.1L185.1 28.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 56.2L185.1 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="46.6" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M67.1 56.2L67.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 56.2L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 56.2L185.1 56.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 112.5L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="88.8" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M67.1 112.5L67.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 112.5L185.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 112.5L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 900.0L185.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="510.7" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<text x="44.1" y="25.2" font-size="11" text-anchor="middle" font-weight="bold">F800</text>
+<text x="44.1" y="38.9" font-size="11" text-anchor="middle" font-weight="bold">F7FF</text>
+<path d="M28.0 28.1L60.1 28.1" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="44.1" y="53.3" font-size="11" text-anchor="middle" font-weight="bold">F000</text>
+<text x="44.1" y="67.0" font-size="11" text-anchor="middle" font-weight="bold">EFFF</text>
+<path d="M28.0 56.2L60.1 56.2" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="109.6" font-size="11" text-anchor="middle" font-weight="bold">E000</text>
+<text x="44.1" y="123.2" font-size="11" text-anchor="middle" font-weight="bold">DFFF</text>
+<path d="M28.0 112.5L60.1 112.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="126.1" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 MEMORY</text>
+<path d="M279.0 0.0L279.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M397.0 0.0L397.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M279.0 0.0L397.0 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M279.0 46.0L397.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="338.0" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M279.0 46.0L279.0 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M397.0 46.0L397.0 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M279.0 46.0L397.0 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M279.0 92.0L397.0 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="338.0" y="73.4" font-size="12.5" text-anchor="middle" font-weight="bold">CHARGEN ROM</text>
+<text x="420.1" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">FC00</text>
+<text x="420.1" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">FBFF</text>
+<path d="M404.0 46.0L436.1 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="420.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="420.1" y="88.9" font-size="11" text-anchor="middle" font-weight="bold">F800</text>
+<text x="338.0" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">RAM AND ROM DETAIL</text>
+<path d="M185.1 0.0L279.0 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M185.1 28.1L279.0 92.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="232.1" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Sorcerer: maincpu Memory Map</text>
+</svg>

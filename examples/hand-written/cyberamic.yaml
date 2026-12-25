@@ -1,0 +1,168 @@
+# Pizza Time Theatre Cyberamic Control Center (6502 CPU board, drawing 08-0001)
+# Decoding: the CPU schematic (U14, U15 and U11, all 7442) in
+#   github.com/palazzol/CyberamicControlCenter, docs/schematics/PTT_CPU.png
+# Registers: firmware/M6502/include/ptt6502.def in the same repository.
+# A 6502 has no separate I/O space, so every device is in the memory map.
+machine: Pizza Time Theatre Cyberamic Control Center
+sources:
+  - "CPU board logic diagram 08-0001 and firmware listings: https://github.com/palazzol/CyberamicControlCenter"
+
+figures:
+  - id: memory
+    title: "Cyberamic Control Center Memory Map"
+    range: 0000-1FFF
+    height: 960
+    columns:
+      - id: CPU
+        heading: 6502 ADDRESS SPACE
+        range: 0000-FFFF              # its own range, so it fills the full height
+        blocks:
+          - {range: 2000-3FFF, label: MIRROR, style: hatched, repeat: {count: 7}}
+          - {range: 0000-1FFF, label: 8K DECODED}
+        notes:
+          - {at: FFFA-FFFF, text: "A13-A15 are not connected. The CPU fetches its vectors from FFFA-FFFF and gets 1FFA-1FFF."}
+
+      - id: ROM2708
+        heading: REV A-C
+        footer: 3 x 2708
+        name: CPU board rev A-C
+        option: CPU BOARD
+        description: Three 1K 2708 EPROMs, decoded by U14.
+        zoom: {of: CPU@0000-1FFF}
+        layout: scale
+        range: 0000-1FFF
+        gap_label: NOT DECODED
+        blocks:
+          - {range: 1C00-1FFF, label: ROM U20}
+          - {range: 1800-1BFF, label: ROM U21}
+          - {range: 1400-17FF, label: ROM U22}
+          - {range: 0000-03FF, label: RAM AND I/O}
+
+      - id: ROM2732
+        heading: REV D
+        footer: 1 x 2732
+        name: CPU board rev D
+        description: One 4K 2732 in the U21 socket, selected whenever A12 is high.
+        gap_label: NOT DECODED
+        addresses: left
+        blocks:
+          - {range: 1000-1FFF, label: ROM U21}
+          - {range: 0000-03FF, label: RAM AND I/O}
+
+      - id: LOW
+        heading: RAM AND I/O DETAIL
+        footer: 128 BYTES EACH
+        zoom: ROM2732@0000-03FF
+        align: bottom
+        row_height: 62
+        blocks:
+          - {range: 0380-03FF, label: AUDIO CARD, description: "A 6821 PIA. Port B drives the DAC08s that set the audio gains."}
+          - {range: 0300-037F, label: TRANSPORT CARD, description: "A 6821 PIA and a UART. This card runs the tape deck and recovers the 4800 baud show data from the tape's second track."}
+          - {range: 0280-02FF, label: 6532 U19 I/O AND TIMER, description: "Reads the microphone switch and AGC knob, and drives the RESET lamp and the eight LEDs on the CPU board."}
+          - {range: 0200-027F, label: 6532 U18 I/O AND TIMER, description: "Reads the eight front panel buttons and drives their lamps."}
+          - {range: 0180-01FF, label: STACK (U19 RAM), description: "The 128 bytes of RAM in U19. The firmware starts the stack at 01F0."}
+          - {range: 0100-017F, label: UART SELECT}
+          - {range: 0080-00FF, label: OUTPUT CARDS, description: "Each character or light card has a 6821 PIA. Character cards drive 14 solenoids and light cards 16 lamps."}
+          - {range: 0000-007F, label: ZERO PAGE RAM (U18 RAM), description: "The 128 bytes of RAM in U18, and the only general-purpose RAM in the machine."}
+
+      - id: CARDS
+        heading: OUTPUT CARD SELECTS
+        footer: 4 BYTES EACH
+        zoom: LOW@0080-00FF
+        align: bottom
+        row_height: 30
+        blocks:
+          - range: 00C0-00FF
+            label: MIRROR OF 0080-00BF
+            style: hatched
+            note: A6 is not decoded
+          - {range: 00A8-00BF, label: NOT DECODED, style: dashed}
+          - {range: 00A4-00A7, label: CARD 10 (BS10)}
+          - {range: 00A0-00A3, label: CARD 9 (BS9)}
+          - {range: 009C-009F, label: CARD 8 (BS8), note: Lights in the main stage firmware}
+          - {range: 0098-009B, label: CARD 7 (BS7), note: Lights in the main stage firmware}
+          - {range: 0080-0083, label: "CARD {n} (BS{n})", repeat: {count: 6}}
+
+    groups:
+      - {columns: [ROM2708, ROM2732], label: CPU BOARD REVISIONS}
+      - {columns: [LOW, CARDS], label: SAME FOR ALL REVISIONS}
+
+  - id: registers
+    title: "Cyberamic Control Center I/O Registers"
+    height: 300
+    columns:
+      - id: U18BITS
+        heading: U18 PORT BITS
+        space: bits
+        zoom: U18@0200-0203
+        cells: [PORT A (IN), PORT B (OUT)]
+        blocks:
+          - {range: "7", cells: [PROG BUTTON, PROG LAMP]}
+          - {range: "6", cells: [SKIP BUTTON, SKIP LAMP]}
+          - {range: "5", cells: [NEXT BUTTON, NEXT LAMP]}
+          - {range: "4", cells: [DIAG BUTTON, DIAG LAMP]}
+          - {range: "3", cells: [SPEC BUTTON, SPEC LAMP]}
+          - {range: "2", cells: [INTRO BUTTON, INTRO LAMP]}
+          - {range: "1", cells: [B'DAY BUTTON, B'DAY LAMP]}
+          - {range: "0", cells: [CHEER BUTTON, CHEER LAMP]}
+
+      - id: U18
+        heading: 6532 U18
+        layout: even
+        range: 0200-0203
+        width: 120
+        addresses: {left: {style: range}}
+        blocks:
+          - {range: 0203, label: DDR B}
+          - {range: 0202, label: PORT B}
+          - {range: 0201, label: DDR A}
+          - {range: 0200, label: PORT A}
+
+      - id: U19
+        heading: 6532 U19
+        layout: even
+        range: 0280-0283
+        width: 120
+        addresses: {right: {style: range}}
+        blocks:
+          - {range: 0283, label: DDR B}
+          - {range: 0282, label: PORT B}
+          - {range: 0281, label: DDR A}
+          - {range: 0280, label: PORT A}
+
+      - id: U19BITS
+        heading: U19 PORT BITS
+        space: bits
+        zoom: U19@0280-0283
+        cells: [PORT A, PORT B (OUT)]
+        blocks:
+          - {range: "7", cells: [AGC 8 (IN), CPU BOARD LED 8]}
+          - {range: "6", cells: [AGC 4 (IN), CPU BOARD LED 7]}
+          - {range: "5", cells: [AGC 2 (IN), CPU BOARD LED 6]}
+          - {range: "4", cells: [AGC 1 (IN), CPU BOARD LED 5]}
+          - {range: "3", cells: [null, CPU BOARD LED 4]}
+          - {range: "2", cells: [null, CPU BOARD LED 3]}
+          - {range: "1", cells: [RESET LAMP (OUT), CPU BOARD LED 2]}
+          - {range: "0", cells: [MIKE SWITCH (IN), CPU BOARD LED 1]}
+
+      - id: XPRT
+        heading: TRANSPORT CARD (6821)
+        layout: even
+        range: 0300-0303
+        addresses: {right: {style: range}}
+        blocks:
+          - {range: 0303, label: CONTROL B}
+          - {range: 0302, label: PORT B / DDR B}
+          - {range: 0301, label: CONTROL A}
+          - {range: 0300, label: PORT A / DDR A}
+
+      - id: AUDIO
+        heading: AUDIO CARD (6821)
+        layout: even
+        range: 0380-0383
+        addresses: {right: {style: range}}
+        blocks:
+          - {range: 0383, label: CONTROL B}
+          - {range: 0382, label: PORT B / DDR B}
+          - {range: 0381, label: CONTROL A}
+          - {range: 0380, label: PORT A / DDR A}

@@ -1,0 +1,280 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="866" height="1044" viewBox="0 -67.6 866.2 1043.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Double Dragon (World set 1): maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="866.2" height="1043.6" fill="#fff"/>
+<path d="M73.2 378.5L73.2 424.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 378.5L191.2 424.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 378.5L191.2 378.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 424.5L191.2 424.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="405.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 7</text>
+<path d="M73.2 424.5L73.2 470.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 424.5L191.2 470.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 424.5L191.2 424.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 470.5L191.2 470.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="451.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 6</text>
+<path d="M73.2 470.5L73.2 516.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 470.5L191.2 516.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 470.5L191.2 470.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 516.5L191.2 516.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="497.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 5</text>
+<path d="M73.2 516.5L73.2 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 516.5L191.2 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 516.5L191.2 516.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 562.5L191.2 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="543.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 4</text>
+<path d="M73.2 562.5L73.2 608.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 562.5L191.2 608.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 562.5L191.2 562.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 608.5L191.2 608.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="589.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 3</text>
+<path d="M73.2 608.5L73.2 654.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 608.5L191.2 654.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 608.5L191.2 608.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 654.5L191.2 654.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="635.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 2</text>
+<path d="M73.2 654.5L73.2 700.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 654.5L191.2 700.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 654.5L191.2 654.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 700.5L191.2 700.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="681.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 1</text>
+<path d="M73.2 700.5L73.2 746.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M191.2 700.5L191.2 746.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 700.5L191.2 700.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.2 746.5L191.2 746.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.2" y="727.9" font-size="12.5" text-anchor="middle" font-weight="bold">ENTRY 0</text>
+<text x="47.1" y="421.6" font-size="11" text-anchor="middle" font-weight="bold">2C000</text>
+<text x="47.1" y="435.2" font-size="11" text-anchor="middle" font-weight="bold">2BFFF</text>
+<path d="M28.0 424.5L66.2 424.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="389.4" font-size="11" text-anchor="middle" font-weight="bold">2FFFF</text>
+<text x="47.1" y="513.6" font-size="11" text-anchor="middle" font-weight="bold">24000</text>
+<text x="47.1" y="527.2" font-size="11" text-anchor="middle" font-weight="bold">23FFF</text>
+<path d="M28.0 516.5L66.2 516.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="467.6" font-size="11" text-anchor="middle" font-weight="bold">28000</text>
+<text x="47.1" y="481.2" font-size="11" text-anchor="middle" font-weight="bold">27FFF</text>
+<path d="M28.0 470.5L66.2 470.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="559.6" font-size="11" text-anchor="middle" font-weight="bold">20000</text>
+<text x="47.1" y="573.2" font-size="11" text-anchor="middle" font-weight="bold">1FFFF</text>
+<path d="M28.0 562.5L66.2 562.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="605.6" font-size="11" text-anchor="middle" font-weight="bold">1C000</text>
+<text x="47.1" y="619.2" font-size="11" text-anchor="middle" font-weight="bold">1BFFF</text>
+<path d="M28.0 608.5L66.2 608.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="651.6" font-size="11" text-anchor="middle" font-weight="bold">18000</text>
+<text x="47.1" y="665.2" font-size="11" text-anchor="middle" font-weight="bold">17FFF</text>
+<path d="M28.0 654.5L66.2 654.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="697.6" font-size="11" text-anchor="middle" font-weight="bold">14000</text>
+<text x="47.1" y="711.2" font-size="11" text-anchor="middle" font-weight="bold">13FFF</text>
+<path d="M28.0 700.5L66.2 700.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="47.1" y="743.4" font-size="11" text-anchor="middle" font-weight="bold">10000</text>
+<text x="132.2" y="365.1" font-size="13" text-anchor="middle" font-weight="bold">MAINCPU ROM</text>
+<text x="132.2" y="349.5" font-size="13" text-anchor="middle" font-weight="bold">MAINBANK: PART OF</text>
+<path d="M335.0 815.6L335.0 829.7" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M453.0 815.6L453.0 829.7" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M335.0 675.0L335.0 698.6" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M453.0 675.0L453.0 698.6" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="394.0" y="691.2" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M335.0 0.0L335.0 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 0.0L453.0 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 0.0L453.0 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 450.0L453.0 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="229.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M335.0 450.0L335.0 675.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 450.0L453.0 675.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 450.0L453.0 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 675.0L453.0 675.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="566.9" font-size="12.5" text-anchor="middle" font-weight="bold">MAINBANK</text>
+<path d="M335.0 698.6L335.0 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 698.6L453.0 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 698.6L453.0 698.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 703.1L453.0 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 703.1L335.0 731.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 703.1L453.0 731.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 703.1L453.0 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 731.2L453.0 731.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="721.6" font-size="12.5" text-anchor="middle" font-weight="bold">BGVIDEORAM</text>
+<path d="M335.0 731.2L335.0 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 731.2L453.0 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 731.2L453.0 731.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 759.4L453.0 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="749.8" font-size="12.5" text-anchor="middle" font-weight="bold">SPRITERAM</text>
+<path d="M335.0 759.4L335.0 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 759.4L453.0 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 759.4L453.0 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 787.5L453.0 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="777.9" font-size="12.5" text-anchor="middle" font-weight="bold">I/O</text>
+<path d="M335.0 787.5L335.0 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 787.5L453.0 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 787.5L453.0 787.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 815.6L453.0 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="806.0" font-size="12.5" text-anchor="middle" font-weight="bold">FGVIDEORAM</text>
+<path d="M335.0 829.7L335.0 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 829.7L453.0 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 829.7L453.0 829.7" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 843.8L453.0 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="840.1" font-size="9.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M335.0 843.8L335.0 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M453.0 843.8L453.0 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 843.8L453.0 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M335.0 900.0L453.0 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.0" y="876.3" font-size="12.5" text-anchor="middle" font-weight="bold">RAMBASE</text>
+<text x="299.5" y="447.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="299.5" y="460.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M284.1 450.0L315.0 450.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="299.5" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="299.5" y="703.5" font-size="11" text-anchor="middle" font-weight="bold">3800</text>
+<text x="299.5" y="717.2" font-size="11" text-anchor="middle" font-weight="bold">37FF</text>
+<path d="M284.1 706.4L315.0 706.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M333.0 703.1L329.0 703.1L320.0 706.4L316.0 706.4" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="299.5" y="649.5" font-size="11" text-anchor="middle" font-weight="bold">4000</text>
+<text x="299.5" y="663.2" font-size="11" text-anchor="middle" font-weight="bold">3FFF</text>
+<path d="M284.1 652.4L315.0 652.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M333.0 675.0L329.0 675.0L320.0 652.4L316.0 652.4" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="299.5" y="730.5" font-size="11" text-anchor="middle" font-weight="bold">3000</text>
+<text x="299.5" y="744.2" font-size="11" text-anchor="middle" font-weight="bold">2FFF</text>
+<path d="M284.1 733.4L315.0 733.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="299.5" y="757.5" font-size="11" text-anchor="middle" font-weight="bold">2800</text>
+<text x="299.5" y="771.2" font-size="11" text-anchor="middle" font-weight="bold">27FF</text>
+<path d="M284.1 760.4L315.0 760.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="299.5" y="784.5" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="299.5" y="798.2" font-size="11" text-anchor="middle" font-weight="bold">1FFF</text>
+<path d="M284.1 787.4L315.0 787.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="299.5" y="811.5" font-size="11" text-anchor="middle" font-weight="bold">1800</text>
+<text x="299.5" y="825.2" font-size="11" text-anchor="middle" font-weight="bold">17FF</text>
+<path d="M284.1 814.4L315.0 814.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="299.5" y="865.5" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="299.5" y="879.2" font-size="11" text-anchor="middle" font-weight="bold">0FFF</text>
+<path d="M284.1 868.4L315.0 868.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M333.0 843.8L329.0 843.8L320.0 868.4L316.0 868.4" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="299.5" y="838.5" font-size="11" text-anchor="middle" font-weight="bold">1400</text>
+<text x="299.5" y="852.2" font-size="11" text-anchor="middle" font-weight="bold">13FF</text>
+<path d="M284.1 841.4L315.0 841.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M333.0 829.7L329.0 829.7L320.0 841.4L316.0 841.4" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="299.5" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<text x="299.5" y="676.5" font-size="11" text-anchor="middle" font-weight="bold">3810</text>
+<text x="299.5" y="690.2" font-size="11" text-anchor="middle" font-weight="bold">380F</text>
+<path d="M284.1 679.4L315.0 679.4" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M333.0 698.6L329.0 698.6L320.0 679.4L316.0 679.4" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="394.0" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">HD6309E MEMORY</text>
+<path d="M533.2 184.0L533.2 230.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M769.2 184.0L769.2 230.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M533.2 0.0L533.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 0.0L769.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 0.0L769.2 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 46.0L769.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="651.2" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">INTERRUPT</text>
+<path d="M533.2 46.0L533.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 46.0L769.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 46.0L769.2 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 92.0L769.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="73.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M651.2 46.0L651.2 92.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="66.2" font-size="12.5" text-anchor="middle" font-weight="bold">SCROLLY</text>
+<text x="710.2" y="80.7" font-size="12.5" text-anchor="middle" font-weight="bold">LO RAM</text>
+<path d="M533.2 92.0L533.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 92.0L769.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 92.0L769.2 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 138.0L769.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="119.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M651.2 92.0L651.2 138.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="112.2" font-size="12.5" text-anchor="middle" font-weight="bold">SCROLLX</text>
+<text x="710.2" y="126.7" font-size="12.5" text-anchor="middle" font-weight="bold">LO RAM</text>
+<path d="M533.2 138.0L533.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 138.0L769.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 138.0L769.2 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 184.0L769.2 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="165.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M651.2 138.0L651.2 184.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="165.4" font-size="12.5" text-anchor="middle" font-weight="bold">BANKSWITCH</text>
+<path d="M533.2 230.0L533.2 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 230.0L769.2 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 230.0L769.2 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 276.0L769.2 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="257.4" font-size="12.5" text-anchor="middle" font-weight="bold">DSW1</text>
+<path d="M651.2 230.0L651.2 276.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="257.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M533.2 276.0L533.2 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 276.0L769.2 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 276.0L769.2 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 322.0L769.2 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="303.4" font-size="12.5" text-anchor="middle" font-weight="bold">DSW0</text>
+<path d="M651.2 276.0L651.2 322.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="303.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M533.2 322.0L533.2 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 322.0L769.2 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 322.0L769.2 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 368.0L769.2 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="349.4" font-size="12.5" text-anchor="middle" font-weight="bold">EXTRA</text>
+<path d="M651.2 322.0L651.2 368.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="349.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M533.2 368.0L533.2 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 368.0L769.2 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 368.0L769.2 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 414.0L769.2 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="395.4" font-size="12.5" text-anchor="middle" font-weight="bold">P2</text>
+<path d="M651.2 368.0L651.2 414.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="395.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M533.2 414.0L533.2 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 414.0L769.2 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 414.0L769.2 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 460.0L769.2 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="592.2" y="441.4" font-size="12.5" text-anchor="middle" font-weight="bold">P1</text>
+<path d="M651.2 414.0L651.2 460.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="710.2" y="441.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="807.2" y="26.9" font-size="11" text-anchor="middle" font-weight="bold">380B–380F</text>
+<text x="807.2" y="72.9" font-size="11" text-anchor="middle" font-weight="bold">380A</text>
+<text x="807.2" y="118.9" font-size="11" text-anchor="middle" font-weight="bold">3809</text>
+<text x="807.2" y="164.9" font-size="11" text-anchor="middle" font-weight="bold">3808</text>
+<text x="807.2" y="256.9" font-size="11" text-anchor="middle" font-weight="bold">3804</text>
+<text x="807.2" y="302.9" font-size="11" text-anchor="middle" font-weight="bold">3803</text>
+<text x="807.2" y="348.9" font-size="11" text-anchor="middle" font-weight="bold">3802</text>
+<text x="807.2" y="394.9" font-size="11" text-anchor="middle" font-weight="bold">3801</text>
+<text x="807.2" y="440.9" font-size="11" text-anchor="middle" font-weight="bold">3800</text>
+<text x="807.2" y="210.9" font-size="11" text-anchor="middle" font-weight="bold">3805–3807</text>
+<text x="592.2" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="710.2" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="651.2" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">RAM AND I/O DETAIL</text>
+<rect x="533.2" y="588.0" width="236.0" height="46.0" fill="url(#hatch)"/>
+<path d="M533.2 588.0L533.2 634.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 588.0L769.2 634.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 588.0L769.2 588.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 634.0L769.2 634.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="575.0" y="602.8" width="152.5" height="16.5" fill="#fff"/>
+<text x="651.2" y="615.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF 2000-21FF</text>
+<path d="M533.2 634.0L533.2 680.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 634.0L769.2 680.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 634.0L769.2 634.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 680.0L769.2 680.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="651.2" y="661.4" font-size="12.5" text-anchor="middle" font-weight="bold">COMRAM</text>
+<text x="791.1" y="631.1" font-size="11" text-anchor="middle" font-weight="bold">2200</text>
+<text x="791.1" y="644.7" font-size="11" text-anchor="middle" font-weight="bold">21FF</text>
+<path d="M776.2 634.0L805.9 634.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="791.1" y="598.9" font-size="11" text-anchor="middle" font-weight="bold">27FF</text>
+<text x="791.1" y="676.9" font-size="11" text-anchor="middle" font-weight="bold">2000</text>
+<text x="651.2" y="574.6" font-size="13" text-anchor="middle" font-weight="bold">I/O DETAIL</text>
+<path d="M533.2 808.0L533.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 808.0L769.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 808.0L769.2 808.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 854.0L769.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="651.2" y="835.4" font-size="12.5" text-anchor="middle" font-weight="bold">PALETTE EXT RAM</text>
+<path d="M533.2 854.0L533.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M769.2 854.0L769.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 854.0L769.2 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M533.2 900.0L769.2 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="651.2" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">PALETTE RAM</text>
+<text x="791.1" y="851.1" font-size="11" text-anchor="middle" font-weight="bold">1200</text>
+<text x="791.1" y="864.7" font-size="11" text-anchor="middle" font-weight="bold">11FF</text>
+<path d="M776.2 854.0L805.9 854.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="791.1" y="818.9" font-size="11" text-anchor="middle" font-weight="bold">13FF</text>
+<text x="791.1" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="651.2" y="794.6" font-size="13" text-anchor="middle" font-weight="bold">RAM DETAIL</text>
+<path d="M280.1 450.0L191.2 378.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M335.0 450.0L280.1 450.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M280.1 675.0L191.2 746.5" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M335.0 675.0L280.1 675.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 698.6L533.2 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 703.1L533.2 460.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 759.4L533.2 588.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 787.5L533.2 680.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 829.7L533.2 808.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M453.0 843.8L533.2 900.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="433.1" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Double Dragon (World set 1): maincpu Memory Map</text>
+</svg>

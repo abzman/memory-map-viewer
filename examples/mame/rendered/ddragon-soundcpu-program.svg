@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="607" height="1028" viewBox="0 -52.0 607.4 1028.0" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Double Dragon (World set 1): soundcpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-52.0" width="607.4" height="1028.0" fill="#fff"/>
+<path d="M78.9 815.6L78.9 839.2" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 815.6L196.9 839.2" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 759.4L78.9 811.1" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 759.4L196.9 811.1" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 703.1L78.9 754.9" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 703.1L196.9 754.9" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M78.9 450.0L78.9 698.6" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M196.9 450.0L196.9 698.6" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="137.9" y="578.8" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED</text>
+<path d="M78.9 0.0L78.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 0.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 0.0L196.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 450.0L196.9 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="137.9" y="229.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<path d="M78.9 698.6L78.9 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 698.6L196.9 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 698.6L196.9 698.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 703.1L196.9 703.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 754.9L78.9 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 754.9L196.9 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 754.9L196.9 754.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 759.4L196.9 759.4" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 811.1L78.9 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 811.1L196.9 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 811.1L196.9 811.1" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 815.6L196.9 815.6" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 839.2L78.9 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 839.2L196.9 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 839.2L196.9 839.2" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 843.8L196.9 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 843.8L78.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M196.9 843.8L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 843.8L196.9 843.8" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M78.9 900.0L196.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="137.9" y="876.3" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<text x="43.4" y="447.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="43.4" y="460.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M28.0 450.0L58.9 450.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="43.4" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="43.4" y="713.1" font-size="11" text-anchor="middle" font-weight="bold">3800</text>
+<text x="43.4" y="726.7" font-size="11" text-anchor="middle" font-weight="bold">37FF</text>
+<path d="M28.0 716.0L58.9 716.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 703.1L72.9 703.1L63.9 716.0L59.9 716.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="767.1" font-size="11" text-anchor="middle" font-weight="bold">2800</text>
+<text x="43.4" y="780.7" font-size="11" text-anchor="middle" font-weight="bold">27FF</text>
+<path d="M28.0 770.0L58.9 770.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 759.4L72.9 759.4L63.9 770.0L59.9 770.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="740.1" font-size="11" text-anchor="middle" font-weight="bold">2802</text>
+<text x="43.4" y="753.7" font-size="11" text-anchor="middle" font-weight="bold">2801</text>
+<path d="M28.0 743.0L58.9 743.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 754.9L72.9 754.9L63.9 743.0L59.9 743.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="821.1" font-size="11" text-anchor="middle" font-weight="bold">1800</text>
+<text x="43.4" y="834.7" font-size="11" text-anchor="middle" font-weight="bold">17FF</text>
+<path d="M28.0 824.0L58.9 824.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 815.6L72.9 815.6L63.9 824.0L59.9 824.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="794.1" font-size="11" text-anchor="middle" font-weight="bold">1801</text>
+<text x="43.4" y="807.7" font-size="11" text-anchor="middle" font-weight="bold">1800</text>
+<path d="M28.0 797.0L58.9 797.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 811.1L72.9 811.1L63.9 797.0L59.9 797.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="875.1" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="43.4" y="888.7" font-size="11" text-anchor="middle" font-weight="bold">0FFF</text>
+<path d="M28.0 878.0L58.9 878.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 843.8L72.9 843.8L63.9 878.0L59.9 878.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="686.1" font-size="11" text-anchor="middle" font-weight="bold">3808</text>
+<text x="43.4" y="699.7" font-size="11" text-anchor="middle" font-weight="bold">3807</text>
+<path d="M28.0 689.0L58.9 689.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 698.6L72.9 698.6L63.9 689.0L59.9 689.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="848.1" font-size="11" text-anchor="middle" font-weight="bold">1001</text>
+<text x="43.4" y="861.7" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<path d="M28.0 851.0L58.9 851.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M76.9 839.2L72.9 839.2L63.9 851.0L59.9 851.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="43.4" y="902.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<path d="M76.9 900.0L72.9 900.0L63.9 899.0L59.9 899.0" fill="none" stroke="#000" stroke-width="0.7"/>
+<text x="137.9" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">MC6809 MEMORY</text>
+<path d="M276.9 0.0L276.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M512.9 0.0L512.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 0.0L512.9 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 46.0L512.9 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="335.9" y="27.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M394.9 0.0L394.9 46.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="453.9" y="20.2" font-size="12.5" text-anchor="middle" font-weight="bold">DDRAGON</text>
+<text x="453.9" y="34.7" font-size="12.5" text-anchor="middle" font-weight="bold">ADPCM</text>
+<text x="549.6" y="26.9" font-size="11" text-anchor="middle" font-weight="bold">3800–3807</text>
+<text x="335.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="453.9" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<path d="M276.9 284.7L276.9 330.7" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M512.9 284.7L512.9 330.7" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 284.7L512.9 284.7" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 330.7L512.9 330.7" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="394.9" y="312.1" font-size="12.5" text-anchor="middle" font-weight="bold">FMSND (YM2151)</text>
+<text x="549.6" y="311.6" font-size="11" text-anchor="middle" font-weight="bold">2800–2801</text>
+<path d="M276.9 569.3L276.9 615.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M512.9 569.3L512.9 615.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 569.3L512.9 569.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 615.3L512.9 615.3" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="335.9" y="589.5" font-size="12.5" text-anchor="middle" font-weight="bold">DDRAGON</text>
+<text x="335.9" y="604.0" font-size="12.5" text-anchor="middle" font-weight="bold">ADPCM STATUS</text>
+<path d="M394.9 569.3L394.9 615.3" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="453.9" y="596.8" font-size="12.5" text-anchor="middle">—</text>
+<text x="534.1" y="596.2" font-size="11" text-anchor="middle" font-weight="bold">1800</text>
+<text x="335.9" y="564.1" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="453.9" y="564.1" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<path d="M276.9 854.0L276.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M512.9 854.0L512.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 854.0L512.9 854.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M276.9 900.0L512.9 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="335.9" y="881.4" font-size="12.5" text-anchor="middle" font-weight="bold">SOUNDLATCH</text>
+<path d="M394.9 854.0L394.9 900.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="453.9" y="881.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="534.1" y="880.9" font-size="11" text-anchor="middle" font-weight="bold">1000</text>
+<text x="335.9" y="848.7" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="453.9" y="848.7" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<path d="M196.9 698.6L276.9 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 703.1L276.9 46.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 754.9L276.9 284.7" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 759.4L276.9 330.7" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 811.1L276.9 569.3" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 815.6L276.9 615.3" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 839.2L276.9 854.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M196.9 843.8L276.9 900.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="303.7" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Double Dragon (World set 1): soundcpu Memory Map</text>
+</svg>

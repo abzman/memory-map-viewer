@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="333" height="534" viewBox="0 -67.6 333.1 533.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Master System II: maincpu I/O Port Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="333.1" height="533.6" fill="#fff"/>
+<rect x="73.1" y="0.0" width="236.0" height="34.0" fill="url(#hatch)"/>
+<path d="M73.1 0.0L73.1 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 0.0L309.1 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 0.0L309.1 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 34.0L309.1 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="127.4" y="8.8" width="127.5" height="16.5" fill="#fff"/>
+<text x="191.1" y="21.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF C0-C1</text>
+<path d="M73.1 34.0L73.1 75.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 34.0L309.1 75.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 34.0L309.1 34.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 75.5L309.1 75.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.1" y="51.9" font-size="12.5" text-anchor="middle" font-weight="bold">SMS INPUT</text>
+<text x="132.1" y="66.4" font-size="12.5" text-anchor="middle" font-weight="bold">PORT DD</text>
+<path d="M191.1 34.0L191.1 75.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="250.1" y="59.2" font-size="12.5" text-anchor="middle">—</text>
+<path d="M73.1 75.5L73.1 117.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 75.5L309.1 117.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 75.5L309.1 75.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 117.0L309.1 117.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.1" y="93.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS INPUT</text>
+<text x="132.1" y="107.9" font-size="12.5" text-anchor="middle" font-weight="bold">PORT DC</text>
+<path d="M191.1 75.5L191.1 117.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="250.1" y="100.7" font-size="12.5" text-anchor="middle">—</text>
+<rect x="73.1" y="117.0" width="236.0" height="34.0" fill="url(#hatch)"/>
+<path d="M73.1 117.0L73.1 151.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 117.0L309.1 151.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 117.0L309.1 117.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 151.0L309.1 151.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="129.4" y="125.8" width="123.3" height="16.5" fill="#fff"/>
+<text x="191.1" y="138.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF 80-81</text>
+<path d="M73.1 151.0L73.1 185.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 151.0L309.1 185.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 151.0L309.1 151.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 185.0L309.1 185.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="191.1" y="172.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS VDP CONTROL</text>
+<path d="M73.1 185.0L73.1 219.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 185.0L309.1 219.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 185.0L309.1 185.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 219.0L309.1 219.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="191.1" y="206.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS VDP DATA</text>
+<path d="M73.1 219.0L73.1 253.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 219.0L309.1 253.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 219.0L309.1 219.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 253.0L309.1 253.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.1" y="240.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS COUNT</text>
+<path d="M191.1 219.0L191.1 253.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="250.1" y="240.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS VDP PSG</text>
+<rect x="73.1" y="253.0" width="236.0" height="34.0" fill="url(#hatch)"/>
+<path d="M73.1 253.0L73.1 287.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 253.0L309.1 287.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 253.0L309.1 253.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 287.0L309.1 287.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="129.4" y="261.8" width="123.3" height="16.5" fill="#fff"/>
+<text x="191.1" y="274.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF 00-01</text>
+<path d="M73.1 287.0L73.1 328.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 287.0L309.1 328.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 287.0L309.1 287.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 328.5L309.1 328.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.1" y="312.2" font-size="12.5" text-anchor="middle">—</text>
+<path d="M191.1 287.0L191.1 328.5" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="250.1" y="304.9" font-size="12.5" text-anchor="middle" font-weight="bold">SMS IO</text>
+<text x="250.1" y="319.4" font-size="12.5" text-anchor="middle" font-weight="bold">CONTROL</text>
+<path d="M73.1 328.5L73.1 370.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M309.1 328.5L309.1 370.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 328.5L309.1 328.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M73.1 370.0L309.1 370.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="132.1" y="353.7" font-size="12.5" text-anchor="middle">—</text>
+<path d="M191.1 328.5L191.1 370.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="250.1" y="346.4" font-size="12.5" text-anchor="middle" font-weight="bold">SMS MEM</text>
+<text x="250.1" y="360.9" font-size="12.5" text-anchor="middle" font-weight="bold">CONTROL</text>
+<text x="47.0" y="20.9" font-size="11" text-anchor="middle" font-weight="bold">C2–FF</text>
+<text x="47.0" y="58.7" font-size="11" text-anchor="middle" font-weight="bold">C1</text>
+<text x="47.0" y="100.2" font-size="11" text-anchor="middle" font-weight="bold">C0</text>
+<text x="47.0" y="137.9" font-size="11" text-anchor="middle" font-weight="bold">82–BF</text>
+<text x="47.0" y="171.9" font-size="11" text-anchor="middle" font-weight="bold">81</text>
+<text x="47.0" y="205.9" font-size="11" text-anchor="middle" font-weight="bold">80</text>
+<text x="47.0" y="239.9" font-size="11" text-anchor="middle" font-weight="bold">40–7F</text>
+<text x="47.0" y="273.9" font-size="11" text-anchor="middle" font-weight="bold">02–3F</text>
+<text x="47.0" y="311.7" font-size="11" text-anchor="middle" font-weight="bold">01</text>
+<text x="47.0" y="353.2" font-size="11" text-anchor="middle" font-weight="bold">00</text>
+<text x="132.1" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">IN</text>
+<text x="250.1" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">OUT</text>
+<text x="191.1" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 PORTS</text>
+<text x="166.6" y="417.7" font-size="16" text-anchor="middle" font-weight="bold">Master System II: maincpu I/O Port</text>
+<text x="166.6" y="437.7" font-size="16" text-anchor="middle" font-weight="bold">Map</text>
+</svg>

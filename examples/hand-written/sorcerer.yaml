@@ -1,0 +1,124 @@
+# Exidy Sorcerer (original model)
+# Memory: Sorcerer Technical Manual (March 1979), Figure 1.
+# Ports:  bit functions as listed in the MAME sorcerer driver.
+machine: Exidy Sorcerer
+sources:
+  - "Sorcerer Technical Manual, March 1979, Figure 1"
+  - "Port bit functions: MAME, src/mame/exidy/sorcerer.cpp"
+
+figures:
+  - id: memory
+    title: "Figure 1. Sorcerer Memory Map"
+    columns:
+      - id: A
+        heading: A
+        footer: NOT TO SCALE
+        zoom: B                       # one arrow per block, to the same address in B
+        gap_label: "UNUSED\nADDRESSES"
+        blocks:
+          - {range: FE00-FFFF, label: USER GRAPHICS, description: "Character patterns for the graphics symbols you define yourself."}
+          - {range: FC00-FDFF, label: STANDARD GRAPHICS, description: "Character patterns for the standard graphics symbols."}
+          - {range: F800-FBFF, label: ASCII PROMS, description: "The built-in character patterns, in PROM."}
+          - {range: F080-F7FF, label: SCREEN RAM, description: "One byte for each of the 64 x 30 character positions. F080 is the upper-left corner and F7FF the lower-right."}
+          - {range: F000-F07F, label: VIDEO SCRATCH RAM, description: "F000 and F001 hold the address of the top of RAM."}
+          - {range: E000-EFFF, label: MONITOR PROMS}
+          - {range: C000-DFFF, label: 8K ROM PAC}
+          - {range: 1F91-1FFF, label: MONITOR RAM, description: "Workspace of the Power-On Monitor, always at the top of RAM."}
+          - {range: 1F50-1F90, label: MONITOR STACK PROPER, description: "The Monitor's stack, just below its workspace."}
+          - {range: 0000-1F4F, label: USER RAM}
+
+      - id: B
+        heading: B
+        name: 8K RAM and 8K ROM PAC
+        footer: APPROX. SCALE
+        gap_label: "UNUSED\nADDRESSES"
+        addresses: {right: {step: 1000}}          # a ruler, not block edges
+        note_width: 125
+        notes:
+          - {at: F000, text: F000 and F001 contain the top of RAM address}
+        blocks:
+          - {range: FE00-FFFF}
+          - {range: FC00-FDFF}
+          - {range: F800-FBFF}
+          - {range: F080-F7FF}
+          - {range: F000-F07F}
+          - {range: E000-EFFF, label: MONITOR PROMS}
+          - {range: C000-DFFF, label: 8K ROM PAC}
+          - {range: 1F91-1FFF}
+          - {range: 1F50-1F90}
+          - {range: 0000-1F4F, label: 8K RAM}
+
+      - id: C
+        heading: C
+        name: 16K RAM and 4K ROM PAC
+        gaps: none
+        addresses: none
+        blocks:
+          - {range: D000-DFFF, label: 4K ROM PAC}
+          - {range: 3F91-3FFF}
+          - {range: 3F50-3F90}
+          - {range: 0000-3F4F, label: 16K RAM}
+
+      # A small detail box floating inside column C. It serves two
+      # configurations: addresses on the right are 4000 higher.
+      - id: stack
+        inset_in: C
+        top: 97FF
+        addresses: {left: {}, right: {offset: 4000}}
+        zoom:
+          - {of: C}
+          - {of: D, offset: 4000}
+        blocks:
+          - {range: 3F91-3FFF, label: MONITOR RAM, description: "Workspace of the Power-On Monitor, always at the top of RAM."}
+          - {range: 3F50-3F90, label: MONITOR STACK PROPER, description: "The Monitor's stack, just below its workspace."}
+
+      - id: D
+        heading: D
+        name: 32K RAM and 16K ROM PAC
+        gaps: none
+        addresses: none
+        blocks:
+          - {range: A000-DFFF, label: 16K ROM PAC}
+          - {range: 7F91-7FFF}
+          - {range: 7F50-7F90}
+          - {range: 0000-7F4F, label: 32K RAM}
+
+    groups:
+      - {columns: [A, B], label: "STANDARD CONFIGURATION\n(8K RAM + 8K ROM PAC INSERTED)"}
+      - {columns: [C, D], label: "ALTERNATIVE CONFIGURATIONS\n(Drawn to Approximate Scale)"}
+
+  - id: ports
+    title: "Sorcerer I/O Port Map"
+    space: ports
+    columns:
+      - id: FDBITS
+        heading: PORT FD DETAIL
+        space: bits
+        zoom: PORTS@FD
+        blocks:
+          - {range: 7-5, label: NOT USED}
+          - {range: "4", read: PARITY ERROR, write: NO PARITY}
+          - {range: "3", read: FRAMING ERROR, write: PARITY TYPE}
+          - {range: "2", read: OVERRUN, write: STOP BITS}
+          - {range: "1", read: DATA AVAILABLE, write: CHARACTER LENGTH BIT 2}
+          - {range: "0", read: TRANSMIT BUFFER EMPTY, write: CHARACTER LENGTH BIT 1}
+
+      - id: PORTS
+        heading: Z80 I/O PORTS
+        gap_label: "NOT USED BY THE SORCERER"
+        blocks:
+          - {range: FF, read: PARALLEL DATA IN, write: PARALLEL DATA OUT, description: "The parallel port. Bit 7 is the data strobe out, and also receives a printer's busy signal."}
+          - {range: FE, read: "KEYBOARD, VSYNC", write: "KEYBOARD SCAN, CASSETTE, RS-232"}
+          - {range: FD, read: UART STATUS, write: UART FORMAT}
+          - {range: FC, read: UART DATA RECEIVED, write: UART DATA TO SEND, description: "One UART serves both the cassette and RS-232 interfaces. Bit 7 of port FE chooses between them."}
+
+      - id: FEBITS
+        heading: PORT FE DETAIL
+        space: bits
+        zoom: PORTS@FE
+        blocks:
+          - {range: "7", read: PARALLEL INPUT CONTROL, write: "1 = RS-232\n0 = CASSETTE"}
+          - {range: "6", read: PARALLEL OUTPUT CONTROL, write: "1 = 1200 BAUD\n0 = 300 BAUD"}
+          - {range: "5", read: VERTICAL SYNC, write: CASSETTE MOTOR 2}
+          - {range: "4", read: KEYBOARD COLUMN 4, write: CASSETTE MOTOR 1}
+          - {range: 3-0, read: KEYBOARD COLUMNS 3-0, write: KEYBOARD LINE SELECT}

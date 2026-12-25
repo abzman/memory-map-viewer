@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="503" height="1432" viewBox="0 -67.6 503.2 1431.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Neo-Geo MV-6F: maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="503.2" height="1431.6" fill="#fff"/>
+<path d="M80.5 1196.0L80.5 1242.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 1196.0L316.5 1242.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 1104.0L80.5 1150.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 1104.0L316.5 1150.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 1012.0L80.5 1058.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 1012.0L316.5 1058.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 920.0L80.5 966.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 920.0L316.5 966.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 782.0L80.5 828.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 782.0L316.5 828.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 644.0L80.5 690.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 644.0L316.5 690.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 552.0L80.5 598.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 552.0L316.5 598.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 460.0L80.5 506.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 460.0L316.5 506.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 322.0L80.5 368.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 322.0L316.5 368.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 230.0L80.5 276.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 230.0L316.5 276.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 138.0L80.5 184.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 138.0L316.5 184.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 46.0L80.5 92.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 46.0L316.5 92.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<text x="198.5" y="1223.4" font-size="12.5" text-anchor="middle" font-weight="bold">NOT USED OR MIRRORED</text>
+<path d="M80.5 0.0L80.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 0.0L316.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 0.0L316.5 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 46.0L316.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">UNMAPPED</text>
+<path d="M198.5 0.0L198.5 46.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="27.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 92.0L80.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 92.0L316.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 92.0L316.5 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 138.0L316.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="119.4" font-size="12.5" text-anchor="middle" font-weight="bold">SAVERAM</text>
+<path d="M80.5 184.0L80.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 184.0L316.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 184.0L316.5 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 230.0L316.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="211.4" font-size="12.5" text-anchor="middle" font-weight="bold">MAINBIOS ROM</text>
+<path d="M80.5 276.0L80.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 276.0L316.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 276.0L316.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 322.0L316.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="303.4" font-size="12.5" text-anchor="middle" font-weight="bold">UNMAPPED</text>
+<path d="M198.5 276.0L198.5 322.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="303.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 368.0L80.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 368.0L316.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 368.0L316.5 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 414.0L316.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="395.4" font-size="12.5" text-anchor="middle" font-weight="bold">PALETTERAM</text>
+<path d="M80.5 414.0L80.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 414.0L316.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 414.0L316.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 460.0L316.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="441.4" font-size="12.5" text-anchor="middle" font-weight="bold">UNMAPPED</text>
+<path d="M198.5 414.0L198.5 460.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="441.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 506.0L80.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 506.0L316.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 506.0L316.5 506.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 552.0L316.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="533.4" font-size="12.5" text-anchor="middle" font-weight="bold">VIDEO REGISTER</text>
+<path d="M80.5 598.0L80.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 598.0L316.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 598.0L316.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 644.0L316.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="625.4" font-size="12.5" text-anchor="middle" font-weight="bold">UNMAPPED</text>
+<path d="M198.5 598.0L198.5 644.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="618.2" font-size="12.5" text-anchor="middle" font-weight="bold">SYSTEMLATCH</text>
+<text x="257.5" y="632.7" font-size="12.5" text-anchor="middle" font-weight="bold">(HC259) A3</text>
+<path d="M80.5 690.0L80.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 690.0L316.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 690.0L316.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 736.0L316.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="717.4" font-size="12.5" text-anchor="middle" font-weight="bold">SYSTEM</text>
+<path d="M198.5 690.0L198.5 736.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="717.4" font-size="12.5" text-anchor="middle" font-weight="bold">IO CONTROL</text>
+<path d="M80.5 736.0L80.5 782.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 736.0L316.5 782.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 736.0L316.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 782.0L316.5 782.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="763.4" font-size="12.5" text-anchor="middle" font-weight="bold">UNMAPPED</text>
+<path d="M198.5 736.0L198.5 782.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="763.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 828.0L80.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 828.0L316.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 828.0L316.5 828.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 874.0L316.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="855.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUDIO COIN</text>
+<path d="M198.5 828.0L198.5 874.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="855.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 874.0L80.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 874.0L316.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 874.0L316.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 920.0L316.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="901.4" font-size="12.5" text-anchor="middle" font-weight="bold">AUDIO COIN</text>
+<path d="M198.5 874.0L198.5 920.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="894.2" font-size="12.5" text-anchor="middle" font-weight="bold">AUDIO</text>
+<text x="257.5" y="908.7" font-size="12.5" text-anchor="middle" font-weight="bold">COMMAND</text>
+<path d="M80.5 966.0L80.5 1012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 966.0L316.5 1012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 966.0L316.5 966.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1012.0L316.5 1012.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="993.4" font-size="12.5" text-anchor="middle" font-weight="bold">TEST</text>
+<path d="M198.5 966.0L198.5 1012.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="993.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M80.5 1058.0L80.5 1104.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 1058.0L316.5 1104.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1058.0L316.5 1058.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1104.0L316.5 1104.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="1085.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M198.5 1058.0L198.5 1104.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="1078.2" font-size="12.5" text-anchor="middle" font-weight="bold">WATCHDOG</text>
+<text x="257.5" y="1092.7" font-size="12.5" text-anchor="middle" font-weight="bold">RESET</text>
+<path d="M80.5 1150.0L80.5 1196.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 1150.0L316.5 1196.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1150.0L316.5 1150.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1196.0L316.5 1196.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="1177.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M80.5 1242.0L80.5 1288.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 1242.0L316.5 1288.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1242.0L316.5 1242.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 1288.0L316.5 1288.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="1262.2" font-size="12.5" text-anchor="middle" font-weight="bold">BANKED</text>
+<text x="139.5" y="1276.7" font-size="12.5" text-anchor="middle" font-weight="bold">VECTORS</text>
+<path d="M198.5 1242.0L198.5 1288.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="1269.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="50.8" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">E00000</text>
+<text x="50.8" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">DFFFFF</text>
+<path d="M28.0 46.0L73.5 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFFFF</text>
+<text x="50.8" y="89.1" font-size="11" text-anchor="middle" font-weight="bold">D10000</text>
+<text x="50.8" y="102.7" font-size="11" text-anchor="middle" font-weight="bold">D0FFFF</text>
+<path d="M28.0 92.0L73.5 92.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="135.1" font-size="11" text-anchor="middle" font-weight="bold">D00000</text>
+<text x="50.8" y="148.7" font-size="11" text-anchor="middle" font-weight="bold">CFFFFF</text>
+<path d="M28.0 138.0L73.5 138.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="227.1" font-size="11" text-anchor="middle" font-weight="bold">C00000</text>
+<text x="50.8" y="240.7" font-size="11" text-anchor="middle" font-weight="bold">BFFFFF</text>
+<path d="M28.0 230.0L73.5 230.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="181.1" font-size="11" text-anchor="middle" font-weight="bold">C20000</text>
+<text x="50.8" y="194.7" font-size="11" text-anchor="middle" font-weight="bold">C1FFFF</text>
+<path d="M28.0 184.0L73.5 184.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="319.1" font-size="11" text-anchor="middle" font-weight="bold">800000</text>
+<text x="50.8" y="332.7" font-size="11" text-anchor="middle" font-weight="bold">7FFFFF</text>
+<path d="M28.0 322.0L73.5 322.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="273.1" font-size="11" text-anchor="middle" font-weight="bold">801000</text>
+<text x="50.8" y="286.7" font-size="11" text-anchor="middle" font-weight="bold">800FFF</text>
+<path d="M28.0 276.0L73.5 276.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="411.1" font-size="11" text-anchor="middle" font-weight="bold">400000</text>
+<text x="50.8" y="424.7" font-size="11" text-anchor="middle" font-weight="bold">3FFFFF</text>
+<path d="M28.0 414.0L73.5 414.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="365.1" font-size="11" text-anchor="middle" font-weight="bold">402000</text>
+<text x="50.8" y="378.7" font-size="11" text-anchor="middle" font-weight="bold">401FFF</text>
+<path d="M28.0 368.0L73.5 368.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="457.1" font-size="11" text-anchor="middle" font-weight="bold">3E0000</text>
+<text x="50.8" y="470.7" font-size="11" text-anchor="middle" font-weight="bold">3DFFFF</text>
+<path d="M28.0 460.0L73.5 460.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="549.1" font-size="11" text-anchor="middle" font-weight="bold">3C0000</text>
+<text x="50.8" y="562.7" font-size="11" text-anchor="middle" font-weight="bold">3BFFFF</text>
+<path d="M28.0 552.0L73.5 552.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="641.1" font-size="11" text-anchor="middle" font-weight="bold">3A0000</text>
+<text x="50.8" y="654.7" font-size="11" text-anchor="middle" font-weight="bold">39FFFF</text>
+<path d="M28.0 644.0L73.5 644.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="733.1" font-size="11" text-anchor="middle" font-weight="bold">380000</text>
+<text x="50.8" y="746.7" font-size="11" text-anchor="middle" font-weight="bold">37FFFF</text>
+<path d="M28.0 736.0L73.5 736.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="687.1" font-size="11" text-anchor="middle" font-weight="bold">380100</text>
+<text x="50.8" y="700.7" font-size="11" text-anchor="middle" font-weight="bold">3800FF</text>
+<path d="M28.0 690.0L73.5 690.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="779.1" font-size="11" text-anchor="middle" font-weight="bold">360000</text>
+<text x="50.8" y="792.7" font-size="11" text-anchor="middle" font-weight="bold">35FFFF</text>
+<path d="M28.0 782.0L73.5 782.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="503.1" font-size="11" text-anchor="middle" font-weight="bold">3C0010</text>
+<text x="50.8" y="516.7" font-size="11" text-anchor="middle" font-weight="bold">3C000F</text>
+<path d="M28.0 506.0L73.5 506.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="825.1" font-size="11" text-anchor="middle" font-weight="bold">320002</text>
+<text x="50.8" y="838.7" font-size="11" text-anchor="middle" font-weight="bold">320001</text>
+<path d="M28.0 828.0L73.5 828.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="963.1" font-size="11" text-anchor="middle" font-weight="bold">300082</text>
+<text x="50.8" y="976.7" font-size="11" text-anchor="middle" font-weight="bold">300081</text>
+<path d="M28.0 966.0L73.5 966.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="917.1" font-size="11" text-anchor="middle" font-weight="bold">320000</text>
+<text x="50.8" y="930.7" font-size="11" text-anchor="middle" font-weight="bold">31FFFF</text>
+<path d="M28.0 920.0L73.5 920.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1055.1" font-size="11" text-anchor="middle" font-weight="bold">300002</text>
+<text x="50.8" y="1068.7" font-size="11" text-anchor="middle" font-weight="bold">300001</text>
+<path d="M28.0 1058.0L73.5 1058.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1009.1" font-size="11" text-anchor="middle" font-weight="bold">300080</text>
+<text x="50.8" y="1022.7" font-size="11" text-anchor="middle" font-weight="bold">30007F</text>
+<path d="M28.0 1012.0L73.5 1012.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1239.1" font-size="11" text-anchor="middle" font-weight="bold">000080</text>
+<text x="50.8" y="1252.7" font-size="11" text-anchor="middle" font-weight="bold">00007F</text>
+<path d="M28.0 1242.0L73.5 1242.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="871.1" font-size="11" text-anchor="middle" font-weight="bold">320001</text>
+<text x="50.8" y="884.7" font-size="11" text-anchor="middle" font-weight="bold">320000</text>
+<path d="M28.0 874.0L73.5 874.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="595.1" font-size="11" text-anchor="middle" font-weight="bold">3A0020</text>
+<text x="50.8" y="608.7" font-size="11" text-anchor="middle" font-weight="bold">3A001F</text>
+<path d="M28.0 598.0L73.5 598.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1101.1" font-size="11" text-anchor="middle" font-weight="bold">300001</text>
+<text x="50.8" y="1114.7" font-size="11" text-anchor="middle" font-weight="bold">300000</text>
+<path d="M28.0 1104.0L73.5 1104.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1284.9" font-size="11" text-anchor="middle" font-weight="bold">000000</text>
+<text x="50.8" y="1193.1" font-size="11" text-anchor="middle" font-weight="bold">100000</text>
+<text x="50.8" y="1206.7" font-size="11" text-anchor="middle" font-weight="bold">0FFFFF</text>
+<path d="M28.0 1196.0L73.5 1196.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="1147.1" font-size="11" text-anchor="middle" font-weight="bold">110000</text>
+<text x="50.8" y="1160.7" font-size="11" text-anchor="middle" font-weight="bold">10FFFF</text>
+<path d="M28.0 1150.0L73.5 1150.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<path d="M328.5 106.2Q324.5 106.2 324.5 110.2L324.5 112.0L321.5 115.0L324.5 118.0L324.5 119.8Q324.5 123.8 328.5 123.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="118.9" font-size="11" text-anchor="start">Ignores address bits F0000</text>
+<path d="M328.5 198.2Q324.5 198.2 324.5 202.2L324.5 204.0L321.5 207.0L324.5 210.0L324.5 211.8Q324.5 215.8 328.5 215.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="210.9" font-size="11" text-anchor="start">Ignores address bits E0000</text>
+<path d="M328.5 382.2Q324.5 382.2 324.5 386.2L324.5 388.0L321.5 391.0L324.5 394.0L324.5 395.8Q324.5 399.8 328.5 399.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="394.9" font-size="11" text-anchor="start">Ignores address bits 3FE000</text>
+<path d="M328.5 513.5Q324.5 513.5 324.5 517.5L324.5 526.0L321.5 529.0L324.5 532.0L324.5 540.5Q324.5 544.5 328.5 544.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="526.2" font-size="11" text-anchor="start">Ignores address bits 1FFF8</text>
+<text x="333.5" y="539.7" font-size="11" text-anchor="start">Ignores address bits 1FFF0</text>
+<path d="M328.5 612.2Q324.5 612.2 324.5 616.2L324.5 618.0L321.5 621.0L324.5 624.0L324.5 625.8Q324.5 629.8 328.5 629.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="624.9" font-size="11" text-anchor="start">Ignores address bits 1FFE0</text>
+<path d="M328.5 697.5Q324.5 697.5 324.5 701.5L324.5 710.0L321.5 713.0L324.5 716.0L324.5 724.5Q324.5 728.5 328.5 728.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="710.2" font-size="11" text-anchor="start">Ignores address bits 1FFFE</text>
+<text x="333.5" y="723.7" font-size="11" text-anchor="start">Ignores address bits 1FF00</text>
+<path d="M328.5 842.2Q324.5 842.2 324.5 846.2L324.5 848.0L321.5 851.0L324.5 854.0L324.5 855.8Q324.5 859.8 328.5 859.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="854.9" font-size="11" text-anchor="start">Ignores address bits 1FFFE</text>
+<path d="M328.5 888.2Q324.5 888.2 324.5 892.2L324.5 894.0L321.5 897.0L324.5 900.0L324.5 901.8Q324.5 905.8 328.5 905.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="900.9" font-size="11" text-anchor="start">Ignores address bits 1FFFE</text>
+<path d="M328.5 980.2Q324.5 980.2 324.5 984.2L324.5 986.0L321.5 989.0L324.5 992.0L324.5 993.8Q324.5 997.8 328.5 997.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="992.9" font-size="11" text-anchor="start">Ignores address bits 1FF7E</text>
+<path d="M328.5 1072.2Q324.5 1072.2 324.5 1076.2L324.5 1078.0L321.5 1081.0L324.5 1084.0L324.5 1085.8Q324.5 1089.8 328.5 1089.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="1084.9" font-size="11" text-anchor="start">Ignores address bits 1FFFE</text>
+<path d="M328.5 1164.2Q324.5 1164.2 324.5 1168.2L324.5 1170.0L321.5 1173.0L324.5 1176.0L324.5 1177.8Q324.5 1181.8 328.5 1181.8" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="333.5" y="1176.9" font-size="11" text-anchor="start">Ignores address bits F0000</text>
+<text x="139.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="257.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="198.5" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">M68000 MEMORY</text>
+<text x="251.6" y="1335.7" font-size="16" text-anchor="middle" font-weight="bold">Neo-Geo MV-6F: maincpu Memory Map</text>
+</svg>

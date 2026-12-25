@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="759" height="1064" viewBox="0 -67.6 758.8 1063.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Genesis (USA, NTSC): maincpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="758.8" height="1063.6" fill="#fff"/>
+<path d="M80.5 736.0L80.5 874.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 736.0L316.5 874.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 460.0L80.5 598.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 460.0L316.5 598.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 276.0L80.5 414.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 276.0L316.5 414.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M80.5 92.0L80.5 230.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M316.5 92.0L316.5 230.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<rect x="80.5" y="0.0" width="236.0" height="46.0" fill="url(#hatch)"/>
+<path d="M80.5 0.0L80.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 0.0L316.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 0.0L316.5 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 46.0L316.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="106.3" y="14.8" width="184.4" height="16.5" fill="#fff"/>
+<text x="198.5" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF E00000-E0FFFF</text>
+<path d="M80.5 46.0L80.5 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 46.0L316.5 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 46.0L316.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 92.0L316.5 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="73.4" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIVE RAM</text>
+<path d="M80.5 230.0L80.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 230.0L316.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 230.0L316.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 276.0L316.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="257.4" font-size="12.5" text-anchor="middle" font-weight="bold">GEN VDP</text>
+<path d="M80.5 414.0L80.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 414.0L316.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 414.0L316.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 460.0L316.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="441.4" font-size="12.5" text-anchor="middle" font-weight="bold">GEN VDP</text>
+<path d="M80.5 598.0L80.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 598.0L316.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 598.0L316.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 644.0L316.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="625.4" font-size="12.5" text-anchor="middle" font-weight="bold">I/O</text>
+<path d="M80.5 644.0L80.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 644.0L316.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 644.0L316.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 690.0L316.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="671.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M198.5 644.0L198.5 690.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="664.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="257.5" y="678.7" font-size="12.5" text-anchor="middle" font-weight="bold">WRITE Z80 RAM</text>
+<path d="M80.5 690.0L80.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 690.0L316.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 690.0L316.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 736.0L316.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="139.5" y="710.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="139.5" y="724.7" font-size="12.5" text-anchor="middle" font-weight="bold">READ Z80 RAM</text>
+<path d="M198.5 690.0L198.5 736.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="257.5" y="710.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="257.5" y="724.7" font-size="12.5" text-anchor="middle" font-weight="bold">WRITE Z80 RAM</text>
+<path d="M80.5 874.0L80.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M316.5 874.0L316.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 874.0L316.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M80.5 920.0L316.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="198.5" y="901.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<text x="50.8" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">E10000</text>
+<text x="50.8" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">E0FFFF</text>
+<path d="M28.0 46.0L73.5 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFFFF</text>
+<text x="50.8" y="227.1" font-size="11" text-anchor="middle" font-weight="bold">D00020</text>
+<text x="50.8" y="240.7" font-size="11" text-anchor="middle" font-weight="bold">D0001F</text>
+<path d="M28.0 230.0L73.5 230.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="89.1" font-size="11" text-anchor="middle" font-weight="bold">E00000</text>
+<text x="50.8" y="102.7" font-size="11" text-anchor="middle" font-weight="bold">DFFFFF</text>
+<path d="M28.0 92.0L73.5 92.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="273.1" font-size="11" text-anchor="middle" font-weight="bold">D00000</text>
+<text x="50.8" y="286.7" font-size="11" text-anchor="middle" font-weight="bold">CFFFFF</text>
+<path d="M28.0 276.0L73.5 276.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="457.1" font-size="11" text-anchor="middle" font-weight="bold">C00000</text>
+<text x="50.8" y="470.7" font-size="11" text-anchor="middle" font-weight="bold">BFFFFF</text>
+<path d="M28.0 460.0L73.5 460.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="411.1" font-size="11" text-anchor="middle" font-weight="bold">C00020</text>
+<text x="50.8" y="424.7" font-size="11" text-anchor="middle" font-weight="bold">C0001F</text>
+<path d="M28.0 414.0L73.5 414.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="641.1" font-size="11" text-anchor="middle" font-weight="bold">A04000</text>
+<text x="50.8" y="654.7" font-size="11" text-anchor="middle" font-weight="bold">A03FFF</text>
+<path d="M28.0 644.0L73.5 644.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="595.1" font-size="11" text-anchor="middle" font-weight="bold">A11202</text>
+<text x="50.8" y="608.7" font-size="11" text-anchor="middle" font-weight="bold">A11201</text>
+<path d="M28.0 598.0L73.5 598.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="687.1" font-size="11" text-anchor="middle" font-weight="bold">A02000</text>
+<text x="50.8" y="700.7" font-size="11" text-anchor="middle" font-weight="bold">A01FFF</text>
+<path d="M28.0 690.0L73.5 690.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="733.1" font-size="11" text-anchor="middle" font-weight="bold">A00000</text>
+<text x="50.8" y="746.7" font-size="11" text-anchor="middle" font-weight="bold">9FFFFF</text>
+<path d="M28.0 736.0L73.5 736.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="50.8" y="916.9" font-size="11" text-anchor="middle" font-weight="bold">000000</text>
+<text x="50.8" y="871.1" font-size="11" text-anchor="middle" font-weight="bold">400000</text>
+<text x="50.8" y="884.7" font-size="11" text-anchor="middle" font-weight="bold">3FFFFF</text>
+<path d="M28.0 874.0L73.5 874.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="139.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="257.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="198.5" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">M68000 MEMORY</text>
+<path d="M396.5 828.0L396.5 874.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M632.5 828.0L632.5 874.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M396.5 736.0L396.5 782.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M632.5 736.0L632.5 782.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M396.5 138.0L396.5 184.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M632.5 138.0L632.5 184.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M396.5 46.0L396.5 92.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M632.5 46.0L632.5 92.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M396.5 0.0L396.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 0.0L632.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 0.0L632.5 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 46.0L632.5 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="27.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M514.5 0.0L514.5 46.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="20.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="573.5" y="34.7" font-size="12.5" text-anchor="middle" font-weight="bold">REQ Z80 RESET</text>
+<path d="M396.5 92.0L396.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 92.0L632.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 92.0L632.5 92.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 138.0L632.5 138.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="112.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="455.5" y="126.7" font-size="12.5" text-anchor="middle" font-weight="bold">CHECK Z80 BUS</text>
+<path d="M514.5 92.0L514.5 138.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="112.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="573.5" y="126.7" font-size="12.5" text-anchor="middle" font-weight="bold">REQ Z80 BUS</text>
+<path d="M396.5 184.0L396.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 184.0L632.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 184.0L632.5 184.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 230.0L632.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="204.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="218.7" font-size="12.5" text-anchor="middle" font-weight="bold">S CTRL READ 2</text>
+<path d="M514.5 184.0L514.5 230.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="204.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT S</text>
+<text x="573.5" y="218.7" font-size="12.5" text-anchor="middle" font-weight="bold">CTRL WRITE 2</text>
+<path d="M396.5 230.0L396.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 230.0L632.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 230.0L632.5 230.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 276.0L632.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="250.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="264.7" font-size="12.5" text-anchor="middle" font-weight="bold">RXDATA READ 2</text>
+<path d="M514.5 230.0L514.5 276.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="257.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M396.5 276.0L396.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 276.0L632.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 276.0L632.5 276.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 322.0L632.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="296.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="310.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA READ 2</text>
+<path d="M514.5 276.0L514.5 322.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="296.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="573.5" y="310.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA WRITE 2</text>
+<path d="M396.5 322.0L396.5 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 322.0L632.5 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 322.0L632.5 322.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 368.0L632.5 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="342.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="356.7" font-size="12.5" text-anchor="middle" font-weight="bold">S CTRL READ 1</text>
+<path d="M514.5 322.0L514.5 368.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="342.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT S</text>
+<text x="573.5" y="356.7" font-size="12.5" text-anchor="middle" font-weight="bold">CTRL WRITE 1</text>
+<path d="M396.5 368.0L396.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 368.0L632.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 368.0L632.5 368.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 414.0L632.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="388.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="402.7" font-size="12.5" text-anchor="middle" font-weight="bold">RXDATA READ 1</text>
+<path d="M514.5 368.0L514.5 414.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="395.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M396.5 414.0L396.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 414.0L632.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 414.0L632.5 414.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 460.0L632.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="434.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="448.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA READ 1</text>
+<path d="M514.5 414.0L514.5 460.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="434.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="573.5" y="448.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA WRITE 1</text>
+<path d="M396.5 460.0L396.5 506.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 460.0L632.5 506.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 460.0L632.5 460.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 506.0L632.5 506.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="480.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="494.7" font-size="12.5" text-anchor="middle" font-weight="bold">S CTRL READ 0</text>
+<path d="M514.5 460.0L514.5 506.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="480.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT S</text>
+<text x="573.5" y="494.7" font-size="12.5" text-anchor="middle" font-weight="bold">CTRL WRITE 0</text>
+<path d="M396.5 506.0L396.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 506.0L632.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 506.0L632.5 506.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 552.0L632.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="526.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="540.7" font-size="12.5" text-anchor="middle" font-weight="bold">RXDATA READ 0</text>
+<path d="M514.5 506.0L514.5 552.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="533.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M396.5 552.0L396.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 552.0L632.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 552.0L632.5 552.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 598.0L632.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="572.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="586.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA READ 0</text>
+<path d="M514.5 552.0L514.5 598.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="572.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="573.5" y="586.7" font-size="12.5" text-anchor="middle" font-weight="bold">TXDATA WRITE 0</text>
+<path d="M396.5 598.0L396.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 598.0L632.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 598.0L632.5 598.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 644.0L632.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="618.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="632.7" font-size="12.5" text-anchor="middle" font-weight="bold">CTRL READ</text>
+<path d="M514.5 598.0L514.5 644.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="618.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="573.5" y="632.7" font-size="12.5" text-anchor="middle" font-weight="bold">CTRL WRITE</text>
+<path d="M396.5 644.0L396.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 644.0L632.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 644.0L632.5 644.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 690.0L632.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="664.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="455.5" y="678.7" font-size="12.5" text-anchor="middle" font-weight="bold">DATA READ</text>
+<path d="M514.5 644.0L514.5 690.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="664.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K IOPORT</text>
+<text x="573.5" y="678.7" font-size="12.5" text-anchor="middle" font-weight="bold">DATA WRITE</text>
+<path d="M396.5 690.0L396.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 690.0L632.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 690.0L632.5 690.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 736.0L632.5 736.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="710.2" font-size="12.5" text-anchor="middle" font-weight="bold">M68K VERSION</text>
+<text x="455.5" y="724.7" font-size="12.5" text-anchor="middle" font-weight="bold">READ</text>
+<path d="M514.5 690.0L514.5 736.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="717.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M396.5 782.0L396.5 828.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 782.0L632.5 828.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 782.0L632.5 782.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 828.0L632.5 828.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="809.4" font-size="12.5" text-anchor="middle">—</text>
+<path d="M514.5 782.0L514.5 828.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="802.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="573.5" y="816.7" font-size="12.5" text-anchor="middle" font-weight="bold">Z80 BANK WRITE</text>
+<path d="M396.5 874.0L396.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M632.5 874.0L632.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 874.0L632.5 874.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M396.5 920.0L632.5 920.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="455.5" y="894.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="455.5" y="908.7" font-size="12.5" text-anchor="middle" font-weight="bold">YM2612 READ</text>
+<path d="M514.5 874.0L514.5 920.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="573.5" y="894.2" font-size="12.5" text-anchor="middle" font-weight="bold">MEGADRIV 68K</text>
+<text x="573.5" y="908.7" font-size="12.5" text-anchor="middle" font-weight="bold">YM2612 WRITE</text>
+<text x="685.2" y="26.9" font-size="11" text-anchor="middle" font-weight="bold">A11200–A11201</text>
+<text x="685.2" y="118.9" font-size="11" text-anchor="middle" font-weight="bold">A11100–A11101</text>
+<text x="685.2" y="210.9" font-size="11" text-anchor="middle" font-weight="bold">A1001E–A1001F</text>
+<text x="685.2" y="256.9" font-size="11" text-anchor="middle" font-weight="bold">A1001C–A1001D</text>
+<text x="685.2" y="302.9" font-size="11" text-anchor="middle" font-weight="bold">A1001A–A1001B</text>
+<text x="685.2" y="348.9" font-size="11" text-anchor="middle" font-weight="bold">A10018–A10019</text>
+<text x="685.2" y="394.9" font-size="11" text-anchor="middle" font-weight="bold">A10016–A10017</text>
+<text x="685.2" y="440.9" font-size="11" text-anchor="middle" font-weight="bold">A10014–A10015</text>
+<text x="685.2" y="486.9" font-size="11" text-anchor="middle" font-weight="bold">A10012–A10013</text>
+<text x="685.2" y="532.9" font-size="11" text-anchor="middle" font-weight="bold">A10010–A10011</text>
+<text x="685.2" y="578.9" font-size="11" text-anchor="middle" font-weight="bold">A1000E–A1000F</text>
+<text x="685.2" y="624.9" font-size="11" text-anchor="middle" font-weight="bold">A10008–A1000D</text>
+<text x="685.2" y="670.9" font-size="11" text-anchor="middle" font-weight="bold">A10002–A10007</text>
+<text x="685.2" y="716.9" font-size="11" text-anchor="middle" font-weight="bold">A10000–A10001</text>
+<text x="685.2" y="808.9" font-size="11" text-anchor="middle" font-weight="bold">A06000–A06001</text>
+<text x="685.2" y="900.9" font-size="11" text-anchor="middle" font-weight="bold">A04000–A04003</text>
+<text x="685.2" y="854.9" font-size="11" text-anchor="middle" font-weight="bold">A04004–A05FFF</text>
+<text x="685.2" y="762.9" font-size="11" text-anchor="middle" font-weight="bold">A06002–A0FFFF</text>
+<text x="685.2" y="164.9" font-size="11" text-anchor="middle" font-weight="bold">A10020–A110FF</text>
+<text x="685.2" y="72.9" font-size="11" text-anchor="middle" font-weight="bold">A11102–A111FF</text>
+<text x="455.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="573.5" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="514.5" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">I/O DETAIL</text>
+<path d="M316.5 598.0L396.5 0.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<path d="M316.5 644.0L396.5 920.0" fill="none" stroke="#000" stroke-width="1" stroke-dasharray="5 3.5"/>
+<text x="379.4" y="967.7" font-size="16" text-anchor="middle" font-weight="bold">Genesis (USA, NTSC): maincpu Memory Map</text>
+</svg>

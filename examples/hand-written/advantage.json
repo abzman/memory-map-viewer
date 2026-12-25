@@ -1,0 +1,355 @@
+{
+  "machine": "North Star Advantage",
+  "sources": [
+    "ADVANTAGE Technical Manual, 00464B and 00464C",
+    "MAME, src/mame/northstar/advantage.cpp"
+  ],
+  "figures": [
+    {
+      "id": "memory",
+      "title": "Advantage Memory Map",
+      "height": "940",
+      "columns": [
+        {
+          "id": "BOOT",
+          "heading": "AT STARTUP",
+          "footer": "Z80 ADDRESSES",
+          "blocks": [
+            {
+              "range": "C000-FFFF",
+              "label": "MAIN RAM PAGE 0",
+              "to": "PHYS@00000-03FFF"
+            },
+            {
+              "range": "8000-BFFF",
+              "label": "BOOT PROM",
+              "to": "PHYS@30000-3FFFF"
+            },
+            {
+              "range": "4000-7FFF",
+              "label": "DISPLAY RAM\nPAGE 9",
+              "to": "PHYS@24000-27FFF"
+            },
+            {
+              "range": "0000-3FFF",
+              "label": "DISPLAY RAM\nPAGE 8",
+              "to": "PHYS@20000-23FFF"
+            }
+          ]
+        },
+        {
+          "id": "PHYS",
+          "heading": "256K PHYSICAL SPACE",
+          "footer": "16 PAGES OF 16K",
+          "address_bits": "18",
+          "width": "190",
+          "addresses": {
+            "left": {}
+          },
+          "blocks": [
+            {
+              "range": "30000-3FFFF",
+              "label": "BOOT PROM\nPAGES C-F\n(2K, REPEATED)"
+            },
+            {
+              "range": "28000-2FFFF",
+              "label": "NOT USED\nPAGES A-B",
+              "style": "dashed"
+            },
+            {
+              "range": "24000-27FFF",
+              "label": "DISPLAY RAM PAGE 9\n(4K, REPEATED 4 TIMES)"
+            },
+            {
+              "range": "20000-23FFF",
+              "label": "DISPLAY RAM PAGE 8",
+              "description": "The first 16K of the 20K of display RAM."
+            },
+            {
+              "range": "10000-1FFFF",
+              "label": "NOT USED\nPAGES 4-7",
+              "style": "dashed"
+            },
+            {
+              "range": "00000-03FFF",
+              "label": "MAIN RAM PAGE {n}",
+              "repeat": {
+                "count": "4",
+                "first": "0"
+              }
+            }
+          ]
+        },
+        {
+          "id": "HANDOFF",
+          "heading": "AFTER DISK BOOT",
+          "footer": "Z80 ADDRESSES",
+          "blocks": [
+            {
+              "range": "C000-FFFF",
+              "label": "MAIN RAM PAGE 0",
+              "to": "PHYS@00000-03FFF"
+            },
+            {
+              "range": "8000-BFFF",
+              "label": "BOOT PROM",
+              "to": "PHYS@30000-3FFFF"
+            },
+            {
+              "range": "4000-7FFF",
+              "label": "MAIN RAM PAGE 0",
+              "to": "PHYS@00000-03FFF"
+            },
+            {
+              "range": "0000-3FFF",
+              "label": "MAIN RAM PAGE 0",
+              "to": "PHYS@00000-03FFF"
+            }
+          ],
+          "notes": [
+            {
+              "at": "C000-FFFF",
+              "text": "The boot code loads at an address from C000 to F800, then the PROM jumps into it."
+            }
+          ]
+        },
+        {
+          "id": "ALLRAM",
+          "heading": "ALL 64K MAIN RAM",
+          "footer": "Z80 ADDRESSES",
+          "blocks": [
+            {
+              "range": "C000-FFFF",
+              "label": "MAIN RAM PAGE 3",
+              "note": "Register A3 = 03"
+            },
+            {
+              "range": "8000-BFFF",
+              "label": "MAIN RAM PAGE 2",
+              "note": "Register A2 = 02"
+            },
+            {
+              "range": "4000-7FFF",
+              "label": "MAIN RAM PAGE 1",
+              "note": "Register A1 = 01"
+            },
+            {
+              "range": "0000-3FFF",
+              "label": "MAIN RAM PAGE 0",
+              "note": "Register A0 = 00"
+            }
+          ]
+        }
+      ],
+      "groups": [
+        {
+          "columns": [
+            "BOOT",
+            "PHYS",
+            "HANDOFF"
+          ],
+          "label": "MAPPINGS SET BY THE BOOT PROM"
+        },
+        {
+          "columns": [
+            "ALLRAM"
+          ],
+          "label": "EXAMPLE OF A PROGRAM'S OWN MAPPING"
+        }
+      ]
+    },
+    {
+      "id": "ports",
+      "title": "Advantage I/O Port Map",
+      "space": "ports",
+      "columns": [
+        {
+          "id": "PORTS",
+          "heading": "Z80 I/O PORTS",
+          "blocks": [
+            {
+              "range": "F0-FF",
+              "read": null,
+              "write": "I/O CONTROL REGISTER"
+            },
+            {
+              "range": "E0-EF",
+              "read": "STATUS REGISTER 1",
+              "write": null
+            },
+            {
+              "range": "D0-DF",
+              "read": "STATUS REGISTER 2",
+              "write": null,
+              "description": "Written by the keyboard's own processor."
+            },
+            {
+              "range": "C0-CF",
+              "read": "CLEAR NMI",
+              "write": "CLEAR NMI"
+            },
+            {
+              "range": "B0-BF",
+              "read": "CLEAR DISPLAY FLAG",
+              "write": "CLEAR DISPLAY FLAG"
+            },
+            {
+              "range": "A0-AF",
+              "read": null,
+              "write": "MEMORY MAPPING REGISTERS",
+              "description": "Four registers, one for each 16K window of the Z80's address space. Bits 7, 2, 1 and 0 choose the page: 00-03 are main RAM, 80 and 81 display RAM, and 84-87 the boot PROM."
+            },
+            {
+              "range": "90-9F",
+              "read": null,
+              "write": "START SCAN REGISTER",
+              "description": "The display line that appears at the top of the screen, for scrolling."
+            },
+            {
+              "range": "80-8F",
+              "read": "FLOPPY DISK AND BEEP",
+              "write": "FLOPPY DISK"
+            },
+            {
+              "range": "70-7F",
+              "read": "I/O BOARD ID",
+              "write": null
+            },
+            {
+              "range": "60-6F",
+              "read": "MEMORY PARITY STATUS",
+              "write": "MEMORY PARITY CONTROL"
+            },
+            {
+              "range": "50-5F",
+              "label": "I/O BOARD SLOT 1"
+            },
+            {
+              "range": "40-4F",
+              "label": "I/O BOARD SLOT 2"
+            },
+            {
+              "range": "30-3F",
+              "label": "I/O BOARD SLOT 3"
+            },
+            {
+              "range": "20-2F",
+              "label": "I/O BOARD SLOT 4"
+            },
+            {
+              "range": "10-1F",
+              "label": "I/O BOARD SLOT 5"
+            },
+            {
+              "range": "00-0F",
+              "label": "I/O BOARD SLOT 6"
+            }
+          ]
+        },
+        {
+          "id": "MAPREGS",
+          "heading": "MEMORY MAPPING",
+          "zoom": "PORTS@A0-AF",
+          "blocks": [
+            {
+              "range": "A4-AF",
+              "label": "REPEATS OF A0-A3",
+              "style": "hatched"
+            },
+            {
+              "range": "A3",
+              "label": "WINDOW C000-FFFF"
+            },
+            {
+              "range": "A2",
+              "label": "WINDOW 8000-BFFF"
+            },
+            {
+              "range": "A1",
+              "label": "WINDOW 4000-7FFF"
+            },
+            {
+              "range": "A0",
+              "label": "WINDOW 0000-3FFF"
+            }
+          ]
+        },
+        {
+          "id": "FLOPPY",
+          "heading": "FLOPPY DISK AND BEEP",
+          "below": "MAPREGS",
+          "zoom": "PORTS@80-8F",
+          "blocks": [
+            {
+              "range": "84-8F",
+              "label": "REPEATS OF 80-83",
+              "style": "hatched"
+            },
+            {
+              "range": "83",
+              "read": "STANDARD BEEP",
+              "write": "SET DISK WRITE FLAG"
+            },
+            {
+              "range": "82",
+              "read": "CLEAR DISK READ FLAG",
+              "write": "SET DISK READ FLAG"
+            },
+            {
+              "range": "81",
+              "read": "SYNC BYTE",
+              "write": "DRIVE CONTROL"
+            },
+            {
+              "range": "80",
+              "read": "DISK DATA",
+              "write": "DISK DATA"
+            }
+          ]
+        },
+        {
+          "id": "IDS",
+          "heading": "I/O BOARD ID",
+          "below": "FLOPPY",
+          "zoom": "PORTS@70-7F",
+          "blocks": [
+            {
+              "range": "78-7F",
+              "label": "REPEATS OF 70-77",
+              "style": "hatched"
+            },
+            {
+              "range": "76-77",
+              "label": "NOT USED (READS FF)",
+              "style": "dashed"
+            },
+            {
+              "range": "75",
+              "label": "SLOT 1 ID"
+            },
+            {
+              "range": "74",
+              "label": "SLOT 2 ID"
+            },
+            {
+              "range": "73",
+              "label": "SLOT 3 ID"
+            },
+            {
+              "range": "72",
+              "label": "SLOT 4 ID"
+            },
+            {
+              "range": "71",
+              "label": "SLOT 5 ID"
+            },
+            {
+              "range": "70",
+              "label": "SLOT 6 ID"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

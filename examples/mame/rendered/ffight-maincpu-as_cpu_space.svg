@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="339" height="1064" viewBox="0 -67.6 339.3 1063.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Final Fight (World, set 1): maincpu as_cpu_space Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-67.6" width="339.3" height="1063.6" fill="#fff"/>
+<path d="M79.3 46.0L79.3 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M315.3 46.0L315.3 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M79.3 900.0L315.3 900.0" fill="none" stroke="#000" stroke-width="1.6" stroke-dasharray="9 6"/>
+<path d="M79.3 0.0L79.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M315.3 0.0L315.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M79.3 0.0L315.3 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M79.3 46.0L315.3 46.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="138.3" y="27.4" font-size="12.5" text-anchor="middle" font-weight="bold">IRQACK</text>
+<path d="M197.3 0.0L197.3 46.0" fill="none" stroke="#000" stroke-width="1.12"/>
+<text x="256.3" y="27.4" font-size="12.5" text-anchor="middle">—</text>
+<text x="50.2" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFFFF</text>
+<text x="50.2" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">000000</text>
+<text x="50.2" y="43.1" font-size="11" text-anchor="middle" font-weight="bold">FFFFF2</text>
+<text x="50.2" y="56.7" font-size="11" text-anchor="middle" font-weight="bold">FFFFF1</text>
+<path d="M28.0 46.0L72.3 46.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="138.3" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">READ</text>
+<text x="256.3" y="-5.3" font-size="10.5" text-anchor="middle" font-weight="bold">WRITE</text>
+<text x="197.3" y="-33.4" font-size="13" text-anchor="middle" font-weight="bold">M68000 MEMORY</text>
+<text x="169.7" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Final Fight (World, set 1): maincpu</text>
+<text x="169.7" y="967.7" font-size="16" text-anchor="middle" font-weight="bold">as_cpu_space Map</text>
+</svg>

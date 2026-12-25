@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="307" height="1064" viewBox="0 -47.6 306.9 1063.6" font-family="Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#000" stroke-linecap="square">
+<title>Wonder Boy: Monster Land (Japan New Ver., MC-8123, 317-0043): soundcpu Memory Map</title>
+<defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V7" stroke="#000" stroke-width="1.1" stroke-opacity=".55"/></pattern></defs>
+<rect x="0" y="-47.6" width="306.9" height="1063.6" fill="#fff"/>
+<path d="M67.1 0.0L67.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 0.0L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 0.0L185.1 0.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 112.5L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="53.4" font-size="12.5" text-anchor="middle" font-weight="bold">SOUND DATA</text>
+<text x="126.1" y="67.9" font-size="12.5" text-anchor="middle" font-weight="bold">(READ)</text>
+<path d="M67.1 112.5L67.1 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 112.5L185.1 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 112.5L185.1 112.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 225.0L185.1 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="165.9" font-size="12.5" text-anchor="middle" font-weight="bold">SN2 (SN76489A)</text>
+<text x="126.1" y="180.4" font-size="12.5" text-anchor="middle" font-weight="bold">(WRITE)</text>
+<path d="M67.1 225.0L67.1 337.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 225.0L185.1 337.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 225.0L185.1 225.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 337.5L185.1 337.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="278.4" font-size="12.5" text-anchor="middle" font-weight="bold">SN1 (SN76489A)</text>
+<text x="126.1" y="292.9" font-size="12.5" text-anchor="middle" font-weight="bold">(WRITE)</text>
+<rect x="67.1" y="337.5" width="118.0" height="84.4" fill="url(#hatch)"/>
+<path d="M67.1 337.5L67.1 421.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 337.5L185.1 421.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 337.5L185.1 337.5" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 421.9L185.1 421.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<rect x="82.2" y="364.2" width="87.9" height="31.0" fill="#fff"/>
+<text x="126.1" y="376.9" font-size="12.5" text-anchor="middle" font-weight="bold">MIRRORS OF</text>
+<text x="126.1" y="391.4" font-size="12.5" text-anchor="middle" font-weight="bold">8000-87FF</text>
+<path d="M67.1 421.9L67.1 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 421.9L185.1 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 421.9L185.1 421.9" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 450.0L185.1 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="440.4" font-size="12.5" text-anchor="middle" font-weight="bold">RAM</text>
+<path d="M67.1 450.0L67.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M185.1 450.0L185.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 450.0L185.1 450.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<path d="M67.1 900.0L185.1 900.0" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="126.1" y="679.4" font-size="12.5" text-anchor="middle" font-weight="bold">ROM</text>
+<text x="44.1" y="109.6" font-size="11" text-anchor="middle" font-weight="bold">E000</text>
+<text x="44.1" y="123.2" font-size="11" text-anchor="middle" font-weight="bold">DFFF</text>
+<path d="M28.0 112.5L60.1 112.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="10.9" font-size="11" text-anchor="middle" font-weight="bold">FFFF</text>
+<text x="44.1" y="419.0" font-size="11" text-anchor="middle" font-weight="bold">8800</text>
+<text x="44.1" y="432.6" font-size="11" text-anchor="middle" font-weight="bold">87FF</text>
+<path d="M28.0 421.9L60.1 421.9" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="222.1" font-size="11" text-anchor="middle" font-weight="bold">C000</text>
+<text x="44.1" y="235.7" font-size="11" text-anchor="middle" font-weight="bold">BFFF</text>
+<path d="M28.0 225.0L60.1 225.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="334.6" font-size="11" text-anchor="middle" font-weight="bold">A000</text>
+<text x="44.1" y="348.2" font-size="11" text-anchor="middle" font-weight="bold">9FFF</text>
+<path d="M28.0 337.5L60.1 337.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="447.1" font-size="11" text-anchor="middle" font-weight="bold">8000</text>
+<text x="44.1" y="460.7" font-size="11" text-anchor="middle" font-weight="bold">7FFF</text>
+<path d="M28.0 450.0L60.1 450.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="44.1" y="896.9" font-size="11" text-anchor="middle" font-weight="bold">0000</text>
+<path d="M197.1 47.5Q193.1 47.5 193.1 51.5L193.1 53.2L190.1 56.2L193.1 59.2L193.1 61.0Q193.1 65.0 197.1 65.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="202.1" y="60.2" font-size="11" text-anchor="start">E000, repeated</text>
+<path d="M197.1 160.0Q193.1 160.0 193.1 164.0L193.1 165.8L190.1 168.8L193.1 171.8L193.1 173.5Q193.1 177.5 197.1 177.5" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="202.1" y="172.7" font-size="11" text-anchor="start">C000, repeated</text>
+<path d="M197.1 272.5Q193.1 272.5 193.1 276.5L193.1 278.2L190.1 281.2L193.1 284.2L193.1 286.0Q193.1 290.0 197.1 290.0" fill="none" stroke="#000" stroke-width="0.9"/>
+<text x="202.1" y="285.2" font-size="11" text-anchor="start">A000, repeated</text>
+<text x="126.1" y="-13.4" font-size="13" text-anchor="middle" font-weight="bold">Z80 MEMORY</text>
+<text x="153.5" y="947.7" font-size="16" text-anchor="middle" font-weight="bold">Wonder Boy: Monster Land (Japan</text>
+<text x="153.5" y="967.7" font-size="16" text-anchor="middle" font-weight="bold">New Ver., MC-8123, 317-0043):</text>
+<text x="153.5" y="987.7" font-size="16" text-anchor="middle" font-weight="bold">soundcpu Memory Map</text>
+</svg>
